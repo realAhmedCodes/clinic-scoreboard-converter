@@ -1,0 +1,4033 @@
+{
+  "workbook": {
+    "source_file": "Scoreboard Test.xlsx",
+    "sheet": "SCOREBOARD",
+    "bounds": "A1:EL10",
+    "notes": {
+      "formula_values": "Formula values come from workbook cached results. They are not recalculated by this script."
+    }
+  },
+  "header_rows": {
+    "title_row": 1,
+    "metric_row": 2,
+    "focus_row": 3,
+    "source_row": 4,
+    "role_row": 5
+  },
+  "merged_ranges": [
+    "AJ1:AP1"
+  ],
+  "column_order": [
+    "focus_source_role_a",
+    "total_revenue_all_services_financial_emr_j_b",
+    "total_product_revenue_all_services_financial_emr_j_c",
+    "theraguns_sold_financial_emr_j_d",
+    "pillows_financial_emr_j_e",
+    "custom_knee_brace_financial_emr_j_f",
+    "orthotics_financial_emr_j_g",
+    "total_payments_all_services_collection_emr_j_h",
+    "revenue_collected_4_wk_avg_collection_ratio_j_i",
+    "ar_90_days_collection_emr_j_j",
+    "total_ar_collection_emr_j_k",
+    "online_bookings_via_jane_bookings_emr_j_l",
+    "consult_requests_marketing_form_m",
+    "consults_turned_ax_marketing_emr_n",
+    "total_ax_all_services_marketing_emr_j_o",
+    "ax_4_week_avg_marketing_gs_j_p",
+    "of_rx_clinic_wide_caseload_emr_j_q",
+    "clinic_pva_r",
+    "s",
+    "cross_referral_ax_total_caseload_nar_nicole_t",
+    "u",
+    "submitted_treatment_plan_jane_j_v",
+    "unsubmitted_treatment_plan_jane_j_w",
+    "x",
+    "cancelled_total_ax_new_clients_emr_j_y",
+    "cancelled_ax_online_online_emr_j_z",
+    "cancelled_ax_online_online_emr_j_aa",
+    "cancelled_online_ax_winback_online_emr_j_ab",
+    "cancellation_caseload_emr_j_ac",
+    "of_fall_offs_total_caseload_emr_j_ad",
+    "fall_off_called_caseload_tracker_nicole_ae",
+    "af",
+    "fb_reviews_marketing_facebook_j_ag",
+    "google_reviews_marketing_google_j_ah",
+    "ai",
+    "total_calls_5530_phone_callhero_j_aj",
+    "missed_calls_phone_callhero_j_ak",
+    "answer_rate_answer_callhero_j_al",
+    "booking_rate_book_callhero_j_am",
+    "nbo_phone_callhero_j_an",
+    "dnb_phone_callhero_j_ao",
+    "winback_ax_only_phone_callhero_j_ap",
+    "aq",
+    "nar_collected_at_ax_tx_plan_nar_j_ar",
+    "nar_collected_at_ax_tx_plan_formula_j_as",
+    "average_prescribed_tx_plan_nar_j_at",
+    "booked_prescribed_total_tx_plan_formula_j_au",
+    "of_tx_plan_given_tx_plan_nar_j_av",
+    "tx_plan_used_tx_plan_nar_j_aw",
+    "nps_collected_at_ax_satisfaction_nps_beth_ax",
+    "nps_collected_at_ax_satisfaction_formula_beth_ay",
+    "follow_up_won_rapport_tracker_beth_az",
+    "dropped_clients_won_commitment_tracker_beth_ba",
+    "bb",
+    "nar_submission_bc",
+    "nar_percentage_bd",
+    "be",
+    "shockwave_alone_emr_bf",
+    "shockwave_pt_emr_bg",
+    "total_shockwave_revenue_emr_bh",
+    "bi",
+    "total_patient_database_beth_bj",
+    "total_active_patients_paula_bk",
+    "calls_made_by_other_clinicians_tracy_bl",
+    "ahs_active_clients_bm",
+    "total_active_called_bn",
+    "discovery_booked_tracy_bo",
+    "md_faxees_sent_tracy_bp",
+    "md_s_called_paula_bq",
+    "emails_sent_paula_br",
+    "open_rate_paula_bs",
+    "email_responses_paula_bt",
+    "beth_outgoing_calls_beth_objections_bu",
+    "beth_incoming_calls_beth_hooks_disovery_calls_bv",
+    "total_calls_beth_bw",
+    "discovery_call_booked_beth_bx",
+    "conversion_by",
+    "discovery_call_delivered_tracy_paula_bz",
+    "paid_virtual_delivered_paula_innocare_ca",
+    "virtual_revenue_beth_cb",
+    "visit_cc",
+    "conversion_cd",
+    "in_person_visit_ce",
+    "cf",
+    "md_f_u_post_vv_tx_calls_cg",
+    "ch",
+    "ci",
+    "pt_total_revenue_financial_emr_j_cj",
+    "pt_ax_marketing_emr_j_ck",
+    "pt_tx_commitment_emr_j_cl",
+    "pt_ahs_ax_ahs_emr_j_cm",
+    "of_total_ax_ahs_ahs_emr_j_cn",
+    "pt_ahs_tx_total_ahs_emr_j_co",
+    "pt_ahs_ax_hip_knee_class_ahs_emr_j_cp",
+    "pt_ahs_tx_hip_knee_class_ahs_emr_j_cq",
+    "pva_4_wk_avg_commitment_formula_j_cr",
+    "pt_available_appts_caseload_estimate_j_cs",
+    "pt_total_available_hours_total_caseload_emr_j_ct",
+    "pt_total_available_hours_pt_only_caseload_emr_j_cu",
+    "pt_total_booked_hours_caseload_emr_j_cv",
+    "pt_arrived_appts_caseload_emr_j_cw",
+    "utilization_with_kines_caseload_formula_j_cx",
+    "utilization_without_kines_caseload_formula_j_cy",
+    "pt_tp_given_cz",
+    "tp_utilization_da",
+    "db",
+    "rmt_total_revenue_financial_emr_j_dc",
+    "rmt_ax_marketing_emr_j_dd",
+    "rmt_tx_commitment_emr_j_de",
+    "pva_4_wk_avg_commitment_formula_j_df",
+    "rmt_available_slots_commitment_emr_j_dg",
+    "rmt_hours_available_caseload_emr_j_dh",
+    "rmt_booked_hours_caseload_emr_j_di",
+    "rmt_arrived_slots_commitment_emr_j_dj",
+    "utilization_caseload_formula_j_dk",
+    "rmt_tp_given_dl",
+    "tp_utilization_dm",
+    "dn",
+    "chiro_total_revenue_financial_emr_j_do",
+    "chiro_ax_marketing_emr_j_dp",
+    "chiro_tx_commitment_emr_j_dq",
+    "pva_4_wk_avg_commitment_formula_j_dr",
+    "chiro_available_slots_commitment_emr_j_ds",
+    "chiro_hours_available_caseload_emr_j_dt",
+    "chiro_booked_hours_caseload_emr_j_du",
+    "chiro_arrived_slots_commitment_emr_j_dv",
+    "utilization_caseload_formula_j_dw",
+    "chiro_tp_given_dx",
+    "tp_utilization_dy",
+    "dz",
+    "pelvic_health_total_revenue_financial_emr_j_ea",
+    "pelvic_health_ax_marketing_emr_j_eb",
+    "pelvic_health_tx_commitment_emr_j_ec",
+    "pva_4_wk_avg_commitment_formula_j_ed",
+    "ee",
+    "true_pva_average_ef",
+    "utilization_eg",
+    "eh",
+    "pva_average_ei",
+    "pelvic_health_available_slots_commitment_emr_ej",
+    "pelvic_health_arrived_slots_commitment_emr_ek",
+    "utilization_caseload_formula_el"
+  ],
+  "columns": {
+    "focus_source_role_a": {
+      "index": 1,
+      "letter": "A",
+      "key": "focus_source_role_a",
+      "header": {
+        "metric": "\\",
+        "focus": "Focus:",
+        "source": "Source:",
+        "role": "Role:",
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 14.63,
+        "is_spacer": false
+      }
+    },
+    "total_revenue_all_services_financial_emr_j_b": {
+      "index": 2,
+      "letter": "B",
+      "key": "total_revenue_all_services_financial_emr_j_b",
+      "header": {
+        "metric": "Total Revenue \n- All Services",
+        "focus": "Financial",
+        "source": "EMR",
+        "role": "J",
+        "top_group": null,
+        "comment": {
+          "text": "======\nID#AAAB5DgiDg8\n    (2026-04-29 16:56:49)\nEnter the total revenue billed across all services for a given week",
+          "author": "None"
+        }
+      },
+      "layout": {
+        "hidden": false,
+        "width": 12.38,
+        "is_spacer": false
+      }
+    },
+    "total_product_revenue_all_services_financial_emr_j_c": {
+      "index": 3,
+      "letter": "C",
+      "key": "total_product_revenue_all_services_financial_emr_j_c",
+      "header": {
+        "metric": "Total Product Revenue - All Services",
+        "focus": "Financial",
+        "source": "EMR",
+        "role": "J",
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    },
+    "theraguns_sold_financial_emr_j_d": {
+      "index": 4,
+      "letter": "D",
+      "key": "theraguns_sold_financial_emr_j_d",
+      "header": {
+        "metric": "Theraguns Sold (#)",
+        "focus": "Financial",
+        "source": "EMR",
+        "role": "J",
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 7.0,
+        "is_spacer": false
+      }
+    },
+    "pillows_financial_emr_j_e": {
+      "index": 5,
+      "letter": "E",
+      "key": "pillows_financial_emr_j_e",
+      "header": {
+        "metric": "Pillows",
+        "focus": "Financial",
+        "source": "EMR",
+        "role": "J",
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    },
+    "custom_knee_brace_financial_emr_j_f": {
+      "index": 6,
+      "letter": "F",
+      "key": "custom_knee_brace_financial_emr_j_f",
+      "header": {
+        "metric": "Custom Knee Brace",
+        "focus": "Financial",
+        "source": "EMR",
+        "role": "J",
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    },
+    "orthotics_financial_emr_j_g": {
+      "index": 7,
+      "letter": "G",
+      "key": "orthotics_financial_emr_j_g",
+      "header": {
+        "metric": "Orthotics",
+        "focus": "Financial",
+        "source": "EMR",
+        "role": "J",
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    },
+    "total_payments_all_services_collection_emr_j_h": {
+      "index": 8,
+      "letter": "H",
+      "key": "total_payments_all_services_collection_emr_j_h",
+      "header": {
+        "metric": "Total Payments - All Services",
+        "focus": "Collection",
+        "source": "EMR",
+        "role": "J",
+        "top_group": null,
+        "comment": {
+          "text": "======\nID#AAAB5DgiDfI\n    (2026-04-29 16:56:49)\nEnter the total payments collected across all services for a given week\n\n\"APPLIED PAYMENTS\"",
+          "author": "None"
+        }
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    },
+    "revenue_collected_4_wk_avg_collection_ratio_j_i": {
+      "index": 9,
+      "letter": "I",
+      "key": "revenue_collected_4_wk_avg_collection_ratio_j_i",
+      "header": {
+        "metric": "Revenue Collected (4 wk avg)",
+        "focus": "Collection",
+        "source": "Ratio",
+        "role": "J",
+        "top_group": null,
+        "comment": {
+          "text": "======\nID#AAAB5DgiDg0\n    (2026-04-29 16:56:49)\nShows the % of total revenue collected across all services for a running 4 week average",
+          "author": "None"
+        }
+      },
+      "layout": {
+        "hidden": false,
+        "width": 15.38,
+        "is_spacer": false
+      }
+    },
+    "ar_90_days_collection_emr_j_j": {
+      "index": 10,
+      "letter": "J",
+      "key": "ar_90_days_collection_emr_j_j",
+      "header": {
+        "metric": "AR > 90 days",
+        "focus": "Collection",
+        "source": "EMR",
+        "role": "J",
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 10.0,
+        "is_spacer": false
+      }
+    },
+    "total_ar_collection_emr_j_k": {
+      "index": 11,
+      "letter": "K",
+      "key": "total_ar_collection_emr_j_k",
+      "header": {
+        "metric": "Total AR",
+        "focus": "Collection",
+        "source": "EMR",
+        "role": "J",
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 11.25,
+        "is_spacer": false
+      }
+    },
+    "online_bookings_via_jane_bookings_emr_j_l": {
+      "index": 12,
+      "letter": "L",
+      "key": "online_bookings_via_jane_bookings_emr_j_l",
+      "header": {
+        "metric": "Online Bookings Via Jane",
+        "focus": "Bookings",
+        "source": "EMR",
+        "role": "J",
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 10.0,
+        "is_spacer": false
+      }
+    },
+    "consult_requests_marketing_form_m": {
+      "index": 13,
+      "letter": "M",
+      "key": "consult_requests_marketing_form_m",
+      "header": {
+        "metric": "Consult Requests",
+        "focus": "Marketing",
+        "source": "Form",
+        "role": null,
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    },
+    "consults_turned_ax_marketing_emr_n": {
+      "index": 14,
+      "letter": "N",
+      "key": "consults_turned_ax_marketing_emr_n",
+      "header": {
+        "metric": "Consults turned Ax",
+        "focus": "Marketing",
+        "source": "EMR",
+        "role": null,
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    },
+    "total_ax_all_services_marketing_emr_j_o": {
+      "index": 15,
+      "letter": "O",
+      "key": "total_ax_all_services_marketing_emr_j_o",
+      "header": {
+        "metric": "Total Ax \n- All Services",
+        "focus": "Marketing",
+        "source": "EMR",
+        "role": "J",
+        "top_group": null,
+        "comment": {
+          "text": "======\nID#AAAB5DgiDfQ\n    (2026-04-29 16:56:49)\nEnter the total Assessments completed across all services for a given week",
+          "author": "None"
+        }
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    },
+    "ax_4_week_avg_marketing_gs_j_p": {
+      "index": 16,
+      "letter": "P",
+      "key": "ax_4_week_avg_marketing_gs_j_p",
+      "header": {
+        "metric": "Ax 4 Week Avg",
+        "focus": "Marketing",
+        "source": "GS",
+        "role": "J",
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    },
+    "of_rx_clinic_wide_caseload_emr_j_q": {
+      "index": 17,
+      "letter": "Q",
+      "key": "of_rx_clinic_wide_caseload_emr_j_q",
+      "header": {
+        "metric": "# of Rx (Clinic Wide)",
+        "focus": "Caseload",
+        "source": "EMR",
+        "role": "J",
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    },
+    "clinic_pva_r": {
+      "index": 18,
+      "letter": "R",
+      "key": "clinic_pva_r",
+      "header": {
+        "metric": "Clinic PVA",
+        "focus": null,
+        "source": null,
+        "role": null,
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    },
+    "s": {
+      "index": 19,
+      "letter": "S",
+      "key": "s",
+      "header": {
+        "metric": null,
+        "focus": null,
+        "source": null,
+        "role": null,
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 1.88,
+        "is_spacer": true
+      }
+    },
+    "cross_referral_ax_total_caseload_nar_nicole_t": {
+      "index": 20,
+      "letter": "T",
+      "key": "cross_referral_ax_total_caseload_nar_nicole_t",
+      "header": {
+        "metric": "CROSS REFERRAL AX (Total)",
+        "focus": "Caseload",
+        "source": "NAR",
+        "role": "Nicole",
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 10.0,
+        "is_spacer": false
+      }
+    },
+    "u": {
+      "index": 21,
+      "letter": "U",
+      "key": "u",
+      "header": {
+        "metric": null,
+        "focus": null,
+        "source": null,
+        "role": null,
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 1.88,
+        "is_spacer": true
+      }
+    },
+    "submitted_treatment_plan_jane_j_v": {
+      "index": 22,
+      "letter": "V",
+      "key": "submitted_treatment_plan_jane_j_v",
+      "header": {
+        "metric": "Submitted",
+        "focus": "Treatment Plan",
+        "source": "Jane",
+        "role": "J",
+        "top_group": null,
+        "comment": {
+          "text": "======\nID#AAAB5DgiDiU\n    (2026-04-29 16:56:49)\n1 Call right away process - What is the way to get notified on a cancellation ASAP? (Look into Jane) - CURRENTLY ON THIS (Jul 12,2022)\n\nLook at cancelled calls, what is happening on the call, reason for cancel etc - how do we adapt as we go forward?\n\n\n2\tIncrease hours required for an online cancel to 48/72 hours\n\n3\tTake away ability to cancel online",
+          "author": "None"
+        }
+      },
+      "layout": {
+        "hidden": false,
+        "width": 10.88,
+        "is_spacer": false
+      }
+    },
+    "unsubmitted_treatment_plan_jane_j_w": {
+      "index": 23,
+      "letter": "W",
+      "key": "unsubmitted_treatment_plan_jane_j_w",
+      "header": {
+        "metric": "Unsubmitted",
+        "focus": "Treatment Plan",
+        "source": "Jane",
+        "role": "J",
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    },
+    "x": {
+      "index": 24,
+      "letter": "X",
+      "key": "x",
+      "header": {
+        "metric": null,
+        "focus": null,
+        "source": null,
+        "role": null,
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 1.88,
+        "is_spacer": true
+      }
+    },
+    "cancelled_total_ax_new_clients_emr_j_y": {
+      "index": 25,
+      "letter": "Y",
+      "key": "cancelled_total_ax_new_clients_emr_j_y",
+      "header": {
+        "metric": "Cancelled \n Total Ax",
+        "focus": "New Clients",
+        "source": "EMR",
+        "role": "J",
+        "top_group": null,
+        "comment": {
+          "text": "======\nID#AAAB5DgiDgE\n    (2026-04-29 16:56:49)\n1 Call right away process - What is the way to get notified on a cancellation ASAP? (Look into Jane) - CURRENTLY ON THIS (Jul 12,2022)\n\nLook at cancelled calls, what is happening on the call, reason for cancel etc - how do we adapt as we go forward?\n\n\n2\tIncrease hours required for an online cancel to 48/72 hours\n\n3\tTake away ability to cancel online",
+          "author": "None"
+        }
+      },
+      "layout": {
+        "hidden": false,
+        "width": 10.88,
+        "is_spacer": false
+      }
+    },
+    "cancelled_ax_online_online_emr_j_z": {
+      "index": 26,
+      "letter": "Z",
+      "key": "cancelled_ax_online_online_emr_j_z",
+      "header": {
+        "metric": "Cancelled \nAx (Online)",
+        "focus": "Online",
+        "source": "EMR",
+        "role": "J",
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    },
+    "cancelled_ax_online_online_emr_j_aa": {
+      "index": 27,
+      "letter": "AA",
+      "key": "cancelled_ax_online_online_emr_j_aa",
+      "header": {
+        "metric": "Cancelled Ax Online %",
+        "focus": "Online",
+        "source": "EMR",
+        "role": "J",
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    },
+    "cancelled_online_ax_winback_online_emr_j_ab": {
+      "index": 28,
+      "letter": "AB",
+      "key": "cancelled_online_ax_winback_online_emr_j_ab",
+      "header": {
+        "metric": "Cancelled Online Ax WINBACK",
+        "focus": "Online",
+        "source": "EMR",
+        "role": "J",
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    },
+    "cancellation_caseload_emr_j_ac": {
+      "index": 29,
+      "letter": "AC",
+      "key": "cancellation_caseload_emr_j_ac",
+      "header": {
+        "metric": "Cancellation %",
+        "focus": "Caseload",
+        "source": "EMR",
+        "role": "J",
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 10.13,
+        "is_spacer": false
+      }
+    },
+    "of_fall_offs_total_caseload_emr_j_ad": {
+      "index": 30,
+      "letter": "AD",
+      "key": "of_fall_offs_total_caseload_emr_j_ad",
+      "header": {
+        "metric": "# of Fall Offs\n(Total)",
+        "focus": "Caseload",
+        "source": "EMR",
+        "role": "J",
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    },
+    "fall_off_called_caseload_tracker_nicole_ae": {
+      "index": 31,
+      "letter": "AE",
+      "key": "fall_off_called_caseload_tracker_nicole_ae",
+      "header": {
+        "metric": "Fall Off % Called",
+        "focus": "Caseload",
+        "source": "Tracker",
+        "role": "Nicole",
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": true,
+        "width": 10.13,
+        "is_spacer": false
+      }
+    },
+    "af": {
+      "index": 32,
+      "letter": "AF",
+      "key": "af",
+      "header": {
+        "metric": null,
+        "focus": null,
+        "source": null,
+        "role": null,
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 1.88,
+        "is_spacer": true
+      }
+    },
+    "fb_reviews_marketing_facebook_j_ag": {
+      "index": 33,
+      "letter": "AG",
+      "key": "fb_reviews_marketing_facebook_j_ag",
+      "header": {
+        "metric": "FB Reviews",
+        "focus": "Marketing",
+        "source": "Facebook",
+        "role": "J",
+        "top_group": null,
+        "comment": {
+          "text": "======\nID#AAAB5DgiDhg\n    (2026-04-29 16:56:49)\nEnter the total number of Facebook reviews to date for a given week",
+          "author": "None"
+        }
+      },
+      "layout": {
+        "hidden": false,
+        "width": 8.13,
+        "is_spacer": false
+      }
+    },
+    "google_reviews_marketing_google_j_ah": {
+      "index": 34,
+      "letter": "AH",
+      "key": "google_reviews_marketing_google_j_ah",
+      "header": {
+        "metric": "Google Reviews",
+        "focus": "Marketing",
+        "source": "Google",
+        "role": "J",
+        "top_group": null,
+        "comment": {
+          "text": "======\nID#AAAB5DgiDfs\n    (2026-04-29 16:56:49)\nEnter the total number of Google Reviews to date for a given week",
+          "author": "None"
+        }
+      },
+      "layout": {
+        "hidden": false,
+        "width": 7.38,
+        "is_spacer": false
+      }
+    },
+    "ai": {
+      "index": 35,
+      "letter": "AI",
+      "key": "ai",
+      "header": {
+        "metric": null,
+        "focus": null,
+        "source": null,
+        "role": null,
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 1.75,
+        "is_spacer": true
+      }
+    },
+    "total_calls_5530_phone_callhero_j_aj": {
+      "index": 36,
+      "letter": "AJ",
+      "key": "total_calls_5530_phone_callhero_j_aj",
+      "header": {
+        "metric": "Total Calls (5530)",
+        "focus": "Phone",
+        "source": "CallHero",
+        "role": "J",
+        "top_group": "PHONE PERFORMANCE",
+        "comment": {
+          "text": "======\nID#AAAB5DgiDhE\n    (2026-04-29 16:56:49)\nEnter the total number of incoming phone calls for a given week",
+          "author": "None"
+        }
+      },
+      "layout": {
+        "hidden": false,
+        "width": 6.88,
+        "is_spacer": false
+      }
+    },
+    "missed_calls_phone_callhero_j_ak": {
+      "index": 37,
+      "letter": "AK",
+      "key": "missed_calls_phone_callhero_j_ak",
+      "header": {
+        "metric": "Missed Calls",
+        "focus": "Phone",
+        "source": "CallHero",
+        "role": "J",
+        "top_group": "PHONE PERFORMANCE",
+        "comment": {
+          "text": "======\nID#AAAB5DgiDiI\n    (2026-04-29 16:56:49)\nEnter the total number of missed phone calls for a given week",
+          "author": "None"
+        }
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    },
+    "answer_rate_answer_callhero_j_al": {
+      "index": 38,
+      "letter": "AL",
+      "key": "answer_rate_answer_callhero_j_al",
+      "header": {
+        "metric": "Answer Rate",
+        "focus": "Answer",
+        "source": "CallHero",
+        "role": "J",
+        "top_group": "PHONE PERFORMANCE",
+        "comment": {
+          "text": "======\nID#AAAB5DgiDic\n    (2026-04-29 16:56:49)\nEnter the phone answer rate for a given week",
+          "author": "None"
+        }
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    },
+    "booking_rate_book_callhero_j_am": {
+      "index": 39,
+      "letter": "AM",
+      "key": "booking_rate_book_callhero_j_am",
+      "header": {
+        "metric": "Booking Rate",
+        "focus": "Book",
+        "source": "CallHero",
+        "role": "J",
+        "top_group": "PHONE PERFORMANCE",
+        "comment": {
+          "text": "======\nID#AAAB5DgiDig\n    (2026-04-29 16:56:49)\nEnter the new patient booking rate over the phone for a given week",
+          "author": "None"
+        }
+      },
+      "layout": {
+        "hidden": false,
+        "width": 8.13,
+        "is_spacer": false
+      }
+    },
+    "nbo_phone_callhero_j_an": {
+      "index": 40,
+      "letter": "AN",
+      "key": "nbo_phone_callhero_j_an",
+      "header": {
+        "metric": "NBO",
+        "focus": "Phone",
+        "source": "CallHero",
+        "role": "J",
+        "top_group": "PHONE PERFORMANCE",
+        "comment": {
+          "text": "======\nID#AAAB5DgiDhM\n    (2026-04-29 16:56:49)\nNBO (New Business Opportunities)\n\nEnter the total number of new patients that called for a given week",
+          "author": "None"
+        }
+      },
+      "layout": {
+        "hidden": false,
+        "width": 6.88,
+        "is_spacer": false
+      }
+    },
+    "dnb_phone_callhero_j_ao": {
+      "index": 41,
+      "letter": "AO",
+      "key": "dnb_phone_callhero_j_ao",
+      "header": {
+        "metric": "DNB",
+        "focus": "Phone",
+        "source": "CallHero",
+        "role": "J",
+        "top_group": "PHONE PERFORMANCE",
+        "comment": {
+          "text": "======\nID#AAAB5DgiDiM\n    (2026-04-29 16:56:49)\nDND (Did Not Book)\n\nEnter the total number of new patients that called but did not book an appointment for a given week",
+          "author": "None"
+        }
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    },
+    "winback_ax_only_phone_callhero_j_ap": {
+      "index": 42,
+      "letter": "AP",
+      "key": "winback_ax_only_phone_callhero_j_ap",
+      "header": {
+        "metric": "Winback (Ax Only)",
+        "focus": "Phone",
+        "source": "CallHero",
+        "role": "J",
+        "top_group": "PHONE PERFORMANCE",
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 8.13,
+        "is_spacer": false
+      }
+    },
+    "aq": {
+      "index": 43,
+      "letter": "AQ",
+      "key": "aq",
+      "header": {
+        "metric": null,
+        "focus": null,
+        "source": null,
+        "role": null,
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 1.75,
+        "is_spacer": true
+      }
+    },
+    "nar_collected_at_ax_tx_plan_nar_j_ar": {
+      "index": 44,
+      "letter": "AR",
+      "key": "nar_collected_at_ax_tx_plan_nar_j_ar",
+      "header": {
+        "metric": "NAR Collected at Ax",
+        "focus": "Tx Plan",
+        "source": "NAR",
+        "role": "J",
+        "top_group": null,
+        "comment": {
+          "text": "======\nID#AAAB5DgiDiE\n    (2026-04-29 16:56:49)\nNPR (New Assessment Registry) \n\nEnter the total number of new patients registered at Assessment across all services for a given week",
+          "author": "None"
+        }
+      },
+      "layout": {
+        "hidden": false,
+        "width": 10.63,
+        "is_spacer": false
+      }
+    },
+    "nar_collected_at_ax_tx_plan_formula_j_as": {
+      "index": 45,
+      "letter": "AS",
+      "key": "nar_collected_at_ax_tx_plan_formula_j_as",
+      "header": {
+        "metric": "NAR % Collected at Ax",
+        "focus": "Tx Plan",
+        "source": "Formula",
+        "role": "J",
+        "top_group": null,
+        "comment": {
+          "text": "======\nID#AAAB5DgiDh8\n    (2026-04-29 16:56:49)\nShows the % of new patients (Assessments) that were registered across all services for a given week",
+          "author": "None"
+        }
+      },
+      "layout": {
+        "hidden": false,
+        "width": 12.38,
+        "is_spacer": false
+      }
+    },
+    "average_prescribed_tx_plan_nar_j_at": {
+      "index": 46,
+      "letter": "AT",
+      "key": "average_prescribed_tx_plan_nar_j_at",
+      "header": {
+        "metric": "Average \nPrescribed",
+        "focus": "Tx Plan",
+        "source": "NAR",
+        "role": "J",
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 15.63,
+        "is_spacer": false
+      }
+    },
+    "booked_prescribed_total_tx_plan_formula_j_au": {
+      "index": 47,
+      "letter": "AU",
+      "key": "booked_prescribed_total_tx_plan_formula_j_au",
+      "header": {
+        "metric": "Booked:Prescribed % \n(Total)",
+        "focus": "Tx Plan",
+        "source": "Formula",
+        "role": "J",
+        "top_group": null,
+        "comment": {
+          "text": "======\nID#AAAB5DgiDgk\n    (2026-04-29 16:56:49)\nShows the % of new patients (Assessments) that were registered across all services for a given week",
+          "author": "None"
+        }
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    },
+    "of_tx_plan_given_tx_plan_nar_j_av": {
+      "index": 48,
+      "letter": "AV",
+      "key": "of_tx_plan_given_tx_plan_nar_j_av",
+      "header": {
+        "metric": "# of Tx Plan Given",
+        "focus": "Tx Plan",
+        "source": "NAR",
+        "role": "J",
+        "top_group": null,
+        "comment": {
+          "text": "======\nID#AAAB5DgiDf4\n    (2026-04-29 16:56:49)\nNPR (New Assessment Registry) \n\nEnter the total number of new patients registered at Assessment across all services for a given week",
+          "author": "None"
+        }
+      },
+      "layout": {
+        "hidden": false,
+        "width": 10.63,
+        "is_spacer": false
+      }
+    },
+    "tx_plan_used_tx_plan_nar_j_aw": {
+      "index": 49,
+      "letter": "AW",
+      "key": "tx_plan_used_tx_plan_nar_j_aw",
+      "header": {
+        "metric": "% Tx Plan Used",
+        "focus": "Tx Plan",
+        "source": "NAR",
+        "role": "J",
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    },
+    "nps_collected_at_ax_satisfaction_nps_beth_ax": {
+      "index": 50,
+      "letter": "AX",
+      "key": "nps_collected_at_ax_satisfaction_nps_beth_ax",
+      "header": {
+        "metric": "NPS Collected at Ax",
+        "focus": "Satisfaction",
+        "source": "NPS",
+        "role": "BETH",
+        "top_group": null,
+        "comment": {
+          "text": "======\nID#AAAB5DgiDhY\n    (2026-04-29 16:56:49)\nNPS (Net Promoter Score)\n\nEnter the number of patient satisfaction cards completed at Assessment across all services for a given week",
+          "author": "None"
+        }
+      },
+      "layout": {
+        "hidden": true,
+        "width": 10.38,
+        "is_spacer": false
+      }
+    },
+    "nps_collected_at_ax_satisfaction_formula_beth_ay": {
+      "index": 51,
+      "letter": "AY",
+      "key": "nps_collected_at_ax_satisfaction_formula_beth_ay",
+      "header": {
+        "metric": "NPS % Collected at Ax",
+        "focus": "Satisfaction",
+        "source": "Formula",
+        "role": "BETH",
+        "top_group": null,
+        "comment": {
+          "text": "======\nID#AAAB5DgiDgM\n    (2026-04-29 16:56:49)\nShows the % of NPS completed at Assessment across all services for a given week",
+          "author": "None"
+        }
+      },
+      "layout": {
+        "hidden": true,
+        "width": 8.63,
+        "is_spacer": false
+      }
+    },
+    "follow_up_won_rapport_tracker_beth_az": {
+      "index": 52,
+      "letter": "AZ",
+      "key": "follow_up_won_rapport_tracker_beth_az",
+      "header": {
+        "metric": "Follow-up \nwon",
+        "focus": "Rapport",
+        "source": "Tracker",
+        "role": "BETH",
+        "top_group": null,
+        "comment": {
+          "text": "======\nID#AAAB5DgiDfg\n    (2026-04-29 16:56:49)\nEnter the total number of patients that booked an appointment during a patient follow-up call for a given week\n\nFollow-up - patients that have been discharged and we called to see how they are doing",
+          "author": "None"
+        }
+      },
+      "layout": {
+        "hidden": true,
+        "width": 11.63,
+        "is_spacer": false
+      },
+      "header_formulas": {
+        "source": "=HYPERLINK(\"https://docs.google.com/spreadsheets/d/1s496B9UDR0V6aowT5LYZIpAazEDG9mXXPINFQ_cf1ls/edit?usp=sharing\",\"Tracker\")"
+      }
+    },
+    "dropped_clients_won_commitment_tracker_beth_ba": {
+      "index": 53,
+      "letter": "BA",
+      "key": "dropped_clients_won_commitment_tracker_beth_ba",
+      "header": {
+        "metric": "Dropped Clients\nwon",
+        "focus": "Commitment",
+        "source": "Tracker",
+        "role": "BETH",
+        "top_group": null,
+        "comment": {
+          "text": "======\nID#AAAB5DgiDhk\n    (2026-04-29 16:56:49)\nEnter the total number of patients that booked an appointment during a patient fall-off call for a given week\n\nFall-off - patients that have not been discharged, have not had an appointment in at least 1 week, and do not have a future appointment booked",
+          "author": "None"
+        }
+      },
+      "layout": {
+        "hidden": true,
+        "width": 13.25,
+        "is_spacer": false
+      },
+      "header_formulas": {
+        "source": "=HYPERLINK(\"https://docs.google.com/spreadsheets/d/1rvlKu2jEbKbuiyAycq48R43M4TBOrds5lktcHJHBvik/edit?usp=sharing\",\"Tracker\")"
+      }
+    },
+    "bb": {
+      "index": 54,
+      "letter": "BB",
+      "key": "bb",
+      "header": {
+        "metric": null,
+        "focus": null,
+        "source": null,
+        "role": null,
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 2.13,
+        "is_spacer": true
+      }
+    },
+    "nar_submission_bc": {
+      "index": 55,
+      "letter": "BC",
+      "key": "nar_submission_bc",
+      "header": {
+        "metric": "NAR Submission",
+        "focus": null,
+        "source": null,
+        "role": null,
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": true,
+        "width": 10.0,
+        "is_spacer": false
+      }
+    },
+    "nar_percentage_bd": {
+      "index": 56,
+      "letter": "BD",
+      "key": "nar_percentage_bd",
+      "header": {
+        "metric": "NAR Percentage",
+        "focus": null,
+        "source": null,
+        "role": null,
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    },
+    "be": {
+      "index": 57,
+      "letter": "BE",
+      "key": "be",
+      "header": {
+        "metric": null,
+        "focus": null,
+        "source": null,
+        "role": null,
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": true,
+        "width": 1.75,
+        "is_spacer": true
+      }
+    },
+    "shockwave_alone_emr_bf": {
+      "index": 58,
+      "letter": "BF",
+      "key": "shockwave_alone_emr_bf",
+      "header": {
+        "metric": "Shockwave Alone",
+        "focus": null,
+        "source": "EMR",
+        "role": "",
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": true,
+        "width": 10.0,
+        "is_spacer": false
+      }
+    },
+    "shockwave_pt_emr_bg": {
+      "index": 59,
+      "letter": "BG",
+      "key": "shockwave_pt_emr_bg",
+      "header": {
+        "metric": "Shockwave + PT",
+        "focus": null,
+        "source": "EMR",
+        "role": "",
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": true,
+        "width": 11.0,
+        "is_spacer": false
+      }
+    },
+    "total_shockwave_revenue_emr_bh": {
+      "index": 60,
+      "letter": "BH",
+      "key": "total_shockwave_revenue_emr_bh",
+      "header": {
+        "metric": "Total Shockwave Revenue",
+        "focus": null,
+        "source": "EMR",
+        "role": null,
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    },
+    "bi": {
+      "index": 61,
+      "letter": "BI",
+      "key": "bi",
+      "header": {
+        "metric": null,
+        "focus": null,
+        "source": null,
+        "role": null,
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": true,
+        "width": 2.0,
+        "is_spacer": true
+      }
+    },
+    "total_patient_database_beth_bj": {
+      "index": 62,
+      "letter": "BJ",
+      "key": "total_patient_database_beth_bj",
+      "header": {
+        "metric": "Total Patient Database",
+        "focus": "Beth",
+        "source": null,
+        "role": null,
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": true,
+        "width": 10.38,
+        "is_spacer": false
+      }
+    },
+    "total_active_patients_paula_bk": {
+      "index": 63,
+      "letter": "BK",
+      "key": "total_active_patients_paula_bk",
+      "header": {
+        "metric": "Total Active Patients",
+        "focus": "Paula",
+        "source": null,
+        "role": null,
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    },
+    "calls_made_by_other_clinicians_tracy_bl": {
+      "index": 64,
+      "letter": "BL",
+      "key": "calls_made_by_other_clinicians_tracy_bl",
+      "header": {
+        "metric": "Calls made by Other Clinicians",
+        "focus": "Tracy",
+        "source": null,
+        "role": null,
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    },
+    "ahs_active_clients_bm": {
+      "index": 65,
+      "letter": "BM",
+      "key": "ahs_active_clients_bm",
+      "header": {
+        "metric": "AHS active clients",
+        "focus": null,
+        "source": null,
+        "role": null,
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    },
+    "total_active_called_bn": {
+      "index": 66,
+      "letter": "BN",
+      "key": "total_active_called_bn",
+      "header": {
+        "metric": "Total Active Called",
+        "focus": null,
+        "source": null,
+        "role": null,
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    },
+    "discovery_booked_tracy_bo": {
+      "index": 67,
+      "letter": "BO",
+      "key": "discovery_booked_tracy_bo",
+      "header": {
+        "metric": "Discovery Booked",
+        "focus": "Tracy",
+        "source": null,
+        "role": null,
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    },
+    "md_faxees_sent_tracy_bp": {
+      "index": 68,
+      "letter": "BP",
+      "key": "md_faxees_sent_tracy_bp",
+      "header": {
+        "metric": "MD faxees sent",
+        "focus": "Tracy",
+        "source": null,
+        "role": null,
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    },
+    "md_s_called_paula_bq": {
+      "index": 69,
+      "letter": "BQ",
+      "key": "md_s_called_paula_bq",
+      "header": {
+        "metric": "MD's called",
+        "focus": "Paula",
+        "source": null,
+        "role": null,
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": true,
+        "width": 9.0,
+        "is_spacer": false
+      }
+    },
+    "emails_sent_paula_br": {
+      "index": 70,
+      "letter": "BR",
+      "key": "emails_sent_paula_br",
+      "header": {
+        "metric": "Emails Sent",
+        "focus": "Paula",
+        "source": null,
+        "role": null,
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": true,
+        "width": 17.25,
+        "is_spacer": false
+      }
+    },
+    "open_rate_paula_bs": {
+      "index": 71,
+      "letter": "BS",
+      "key": "open_rate_paula_bs",
+      "header": {
+        "metric": "Open Rate",
+        "focus": "Paula",
+        "source": null,
+        "role": null,
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": true,
+        "width": 11.0,
+        "is_spacer": false
+      }
+    },
+    "email_responses_paula_bt": {
+      "index": 72,
+      "letter": "BT",
+      "key": "email_responses_paula_bt",
+      "header": {
+        "metric": "Email Responses",
+        "focus": "Paula",
+        "source": null,
+        "role": null,
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    },
+    "beth_outgoing_calls_beth_objections_bu": {
+      "index": 73,
+      "letter": "BU",
+      "key": "beth_outgoing_calls_beth_objections_bu",
+      "header": {
+        "metric": "Beth Outgoing Calls",
+        "focus": "Beth",
+        "source": "OBJECTIONS",
+        "role": null,
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    },
+    "beth_incoming_calls_beth_hooks_disovery_calls_bv": {
+      "index": 74,
+      "letter": "BV",
+      "key": "beth_incoming_calls_beth_hooks_disovery_calls_bv",
+      "header": {
+        "metric": "Beth incoming Calls",
+        "focus": "Beth",
+        "source": "HOOKS",
+        "role": "DISOVERY calls",
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    },
+    "total_calls_beth_bw": {
+      "index": 75,
+      "letter": "BW",
+      "key": "total_calls_beth_bw",
+      "header": {
+        "metric": "Total Calls",
+        "focus": "Beth",
+        "source": null,
+        "role": null,
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    },
+    "discovery_call_booked_beth_bx": {
+      "index": 76,
+      "letter": "BX",
+      "key": "discovery_call_booked_beth_bx",
+      "header": {
+        "metric": "Discovery Call Booked",
+        "focus": "Beth",
+        "source": null,
+        "role": null,
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    },
+    "conversion_by": {
+      "index": 77,
+      "letter": "BY",
+      "key": "conversion_by",
+      "header": {
+        "metric": "Conversion",
+        "focus": null,
+        "source": null,
+        "role": null,
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    },
+    "discovery_call_delivered_tracy_paula_bz": {
+      "index": 78,
+      "letter": "BZ",
+      "key": "discovery_call_delivered_tracy_paula_bz",
+      "header": {
+        "metric": "Discovery Call Delivered",
+        "focus": "Tracy+Paula",
+        "source": null,
+        "role": null,
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    },
+    "paid_virtual_delivered_paula_innocare_ca": {
+      "index": 79,
+      "letter": "CA",
+      "key": "paid_virtual_delivered_paula_innocare_ca",
+      "header": {
+        "metric": "Paid Virtual Delivered",
+        "focus": "Paula",
+        "source": null,
+        "role": "innocare",
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    },
+    "virtual_revenue_beth_cb": {
+      "index": 80,
+      "letter": "CB",
+      "key": "virtual_revenue_beth_cb",
+      "header": {
+        "metric": "Virtual Revenue",
+        "focus": "Beth",
+        "source": null,
+        "role": null,
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    },
+    "visit_cc": {
+      "index": 81,
+      "letter": "CC",
+      "key": "visit_cc",
+      "header": {
+        "metric": "$$/Visit",
+        "focus": null,
+        "source": null,
+        "role": null,
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    },
+    "conversion_cd": {
+      "index": 82,
+      "letter": "CD",
+      "key": "conversion_cd",
+      "header": {
+        "metric": "Conversion",
+        "focus": null,
+        "source": null,
+        "role": null,
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    },
+    "in_person_visit_ce": {
+      "index": 83,
+      "letter": "CE",
+      "key": "in_person_visit_ce",
+      "header": {
+        "metric": "In-Person Visit",
+        "focus": null,
+        "source": null,
+        "role": null,
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    },
+    "cf": {
+      "index": 84,
+      "letter": "CF",
+      "key": "cf",
+      "header": {
+        "metric": null,
+        "focus": null,
+        "source": null,
+        "role": null,
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": true,
+        "width": 2.0,
+        "is_spacer": true
+      }
+    },
+    "md_f_u_post_vv_tx_calls_cg": {
+      "index": 85,
+      "letter": "CG",
+      "key": "md_f_u_post_vv_tx_calls_cg",
+      "header": {
+        "metric": "MD F/U post  VV tx calls",
+        "focus": null,
+        "source": null,
+        "role": null,
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": true,
+        "width": 11.0,
+        "is_spacer": false
+      }
+    },
+    "ch": {
+      "index": 86,
+      "letter": "CH",
+      "key": "ch",
+      "header": {
+        "metric": null,
+        "focus": null,
+        "source": null,
+        "role": null,
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": true
+      }
+    },
+    "ci": {
+      "index": 87,
+      "letter": "CI",
+      "key": "ci",
+      "header": {
+        "metric": null,
+        "focus": null,
+        "source": null,
+        "role": null,
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": true,
+        "width": 2.25,
+        "is_spacer": true
+      }
+    },
+    "pt_total_revenue_financial_emr_j_cj": {
+      "index": 88,
+      "letter": "CJ",
+      "key": "pt_total_revenue_financial_emr_j_cj",
+      "header": {
+        "metric": "PT Total Revenue",
+        "focus": "Financial",
+        "source": "EMR",
+        "role": "J",
+        "top_group": null,
+        "comment": {
+          "text": "======\nID#AAAB5DgiDgs\n    (2026-04-29 16:56:49)\nEnter the total amount of revenue billed for the service for a given week",
+          "author": "None"
+        }
+      },
+      "layout": {
+        "hidden": false,
+        "width": 11.0,
+        "is_spacer": false
+      }
+    },
+    "pt_ax_marketing_emr_j_ck": {
+      "index": 89,
+      "letter": "CK",
+      "key": "pt_ax_marketing_emr_j_ck",
+      "header": {
+        "metric": "PT Ax",
+        "focus": "Marketing",
+        "source": "EMR",
+        "role": "J",
+        "top_group": null,
+        "comment": {
+          "text": "======\nID#AAAB5DgiDho\n    (2026-04-29 16:56:49)\nEnter the total number of Assessments completed for the service for a given week",
+          "author": "None"
+        }
+      },
+      "layout": {
+        "hidden": false,
+        "width": 10.13,
+        "is_spacer": false
+      }
+    },
+    "pt_tx_commitment_emr_j_cl": {
+      "index": 90,
+      "letter": "CL",
+      "key": "pt_tx_commitment_emr_j_cl",
+      "header": {
+        "metric": "PT Tx",
+        "focus": "Commitment",
+        "source": "EMR",
+        "role": "J",
+        "top_group": null,
+        "comment": {
+          "text": "======\nID#AAAB5DgiDgQ\n    (2026-04-29 16:56:49)\nEnter the total number of treatments completed for the service for a given week",
+          "author": "None"
+        }
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    },
+    "pt_ahs_ax_ahs_emr_j_cm": {
+      "index": 91,
+      "letter": "CM",
+      "key": "pt_ahs_ax_ahs_emr_j_cm",
+      "header": {
+        "metric": "PT AHS Ax",
+        "focus": "AHS",
+        "source": "EMR",
+        "role": "J",
+        "top_group": null,
+        "comment": {
+          "text": "======\nID#AAAB5DgiDhQ\n    (2026-04-29 16:56:49)\nIn product report, please count the number of AHS Assessments (Ax)",
+          "author": "None"
+        }
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    },
+    "of_total_ax_ahs_ahs_emr_j_cn": {
+      "index": 92,
+      "letter": "CN",
+      "key": "of_total_ax_ahs_ahs_emr_j_cn",
+      "header": {
+        "metric": "% of Total Ax (AHS)",
+        "focus": "AHS",
+        "source": "EMR",
+        "role": "J",
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    },
+    "pt_ahs_tx_total_ahs_emr_j_co": {
+      "index": 93,
+      "letter": "CO",
+      "key": "pt_ahs_tx_total_ahs_emr_j_co",
+      "header": {
+        "metric": "PT AHS Tx (Total)",
+        "focus": "AHS",
+        "source": "EMR",
+        "role": "J",
+        "top_group": null,
+        "comment": {
+          "text": "======\nID#AAAB5DgiDf8\n    (2026-04-29 16:56:49)\nIn product report, please count the number of AHS Treatment (Tx)",
+          "author": "None"
+        }
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    },
+    "pt_ahs_ax_hip_knee_class_ahs_emr_j_cp": {
+      "index": 94,
+      "letter": "CP",
+      "key": "pt_ahs_ax_hip_knee_class_ahs_emr_j_cp",
+      "header": {
+        "metric": "PT AHS \nAx (Hip&Knee Class)",
+        "focus": "AHS",
+        "source": "EMR",
+        "role": "J",
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    },
+    "pt_ahs_tx_hip_knee_class_ahs_emr_j_cq": {
+      "index": 95,
+      "letter": "CQ",
+      "key": "pt_ahs_tx_hip_knee_class_ahs_emr_j_cq",
+      "header": {
+        "metric": "PT AHS Tx (Hip&Knee Class)",
+        "focus": "AHS",
+        "source": "EMR",
+        "role": "J",
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    },
+    "pva_4_wk_avg_commitment_formula_j_cr": {
+      "index": 96,
+      "letter": "CR",
+      "key": "pva_4_wk_avg_commitment_formula_j_cr",
+      "header": {
+        "metric": "PVA \n(4 wk avg)",
+        "focus": "Commitment",
+        "source": "Formula",
+        "role": "J",
+        "top_group": null,
+        "comment": {
+          "text": "======\nID#AAAB5DgiDfk\n    (2026-04-29 16:56:49)\nPVA (Patient Visit Average) \n\nShows the average number of treatments sessions per Assessment completed for the service for a running 4 week average",
+          "author": "None"
+        }
+      },
+      "layout": {
+        "hidden": false,
+        "width": 11.5,
+        "is_spacer": false
+      }
+    },
+    "pt_available_appts_caseload_estimate_j_cs": {
+      "index": 97,
+      "letter": "CS",
+      "key": "pt_available_appts_caseload_estimate_j_cs",
+      "header": {
+        "metric": "PT Available appts",
+        "focus": "Caseload",
+        "source": "Estimate",
+        "role": "J",
+        "top_group": null,
+        "comment": {
+          "text": "======\nID#AAAB5DgiDh4\n    (2026-04-29 16:56:49)\nEnter the total number of available appointments for the service for a given week.\n\nNote: This is number of appointments NOT hours",
+          "author": "None"
+        }
+      },
+      "layout": {
+        "hidden": true,
+        "width": 11.88,
+        "is_spacer": false
+      }
+    },
+    "pt_total_available_hours_total_caseload_emr_j_ct": {
+      "index": 98,
+      "letter": "CT",
+      "key": "pt_total_available_hours_total_caseload_emr_j_ct",
+      "header": {
+        "metric": "PT Total Available Hours \n(Total)",
+        "focus": "Caseload",
+        "source": "EMR",
+        "role": "J",
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 11.88,
+        "is_spacer": false
+      }
+    },
+    "pt_total_available_hours_pt_only_caseload_emr_j_cu": {
+      "index": 99,
+      "letter": "CU",
+      "key": "pt_total_available_hours_pt_only_caseload_emr_j_cu",
+      "header": {
+        "metric": "PT Total Available Hours \n(PT only)",
+        "focus": "Caseload",
+        "source": "EMR",
+        "role": "J",
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    },
+    "pt_total_booked_hours_caseload_emr_j_cv": {
+      "index": 100,
+      "letter": "CV",
+      "key": "pt_total_booked_hours_caseload_emr_j_cv",
+      "header": {
+        "metric": "PT Total BOOKED hours",
+        "focus": "Caseload",
+        "source": "EMR",
+        "role": "J",
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    },
+    "pt_arrived_appts_caseload_emr_j_cw": {
+      "index": 101,
+      "letter": "CW",
+      "key": "pt_arrived_appts_caseload_emr_j_cw",
+      "header": {
+        "metric": "PT Arrived appts",
+        "focus": "Caseload",
+        "source": "EMR",
+        "role": "J",
+        "top_group": null,
+        "comment": {
+          "text": "======\nID#AAAB5DgiDgY\n    (2026-04-29 16:56:49)\nEnter the total number of booked appointments (Ax + Tx) for the service for a given week\n\nNote: This is number of appointments NOT hours",
+          "author": "None"
+        }
+      },
+      "layout": {
+        "hidden": false,
+        "width": 10.75,
+        "is_spacer": false
+      }
+    },
+    "utilization_with_kines_caseload_formula_j_cx": {
+      "index": 102,
+      "letter": "CX",
+      "key": "utilization_with_kines_caseload_formula_j_cx",
+      "header": {
+        "metric": "Utilization (With Kines)",
+        "focus": "Caseload",
+        "source": "Formula",
+        "role": "J",
+        "top_group": null,
+        "comment": {
+          "text": "======\nID#AAAB5DgiDfM\n    (2026-04-29 16:56:49)\nShows the percent of available appointments that were booked for the service for a given week",
+          "author": "None"
+        }
+      },
+      "layout": {
+        "hidden": false,
+        "width": 9.25,
+        "is_spacer": false
+      }
+    },
+    "utilization_without_kines_caseload_formula_j_cy": {
+      "index": 103,
+      "letter": "CY",
+      "key": "utilization_without_kines_caseload_formula_j_cy",
+      "header": {
+        "metric": "Utilization (Without Kines)",
+        "focus": "Caseload",
+        "source": "Formula",
+        "role": "J",
+        "top_group": null,
+        "comment": {
+          "text": "======\nID#AAAB5DgiDgo\n    (2026-04-29 16:56:49)\nShows the percent of available appointments that were booked for the service for a given week",
+          "author": "None"
+        }
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    },
+    "pt_tp_given_cz": {
+      "index": 104,
+      "letter": "CZ",
+      "key": "pt_tp_given_cz",
+      "header": {
+        "metric": "PT TP Given",
+        "focus": null,
+        "source": null,
+        "role": null,
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    },
+    "tp_utilization_da": {
+      "index": 105,
+      "letter": "DA",
+      "key": "tp_utilization_da",
+      "header": {
+        "metric": "TP Utilization",
+        "focus": null,
+        "source": null,
+        "role": null,
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    },
+    "db": {
+      "index": 106,
+      "letter": "DB",
+      "key": "db",
+      "header": {
+        "metric": null,
+        "focus": null,
+        "source": null,
+        "role": null,
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 2.13,
+        "is_spacer": true
+      }
+    },
+    "rmt_total_revenue_financial_emr_j_dc": {
+      "index": 107,
+      "letter": "DC",
+      "key": "rmt_total_revenue_financial_emr_j_dc",
+      "header": {
+        "metric": "RMT Total Revenue",
+        "focus": "Financial",
+        "source": "EMR",
+        "role": "J",
+        "top_group": null,
+        "comment": {
+          "text": "======\nID#AAAB5DgiDhw\n    (2026-04-29 16:56:49)\nEnter the total amount of revenue billed for the service for a given week",
+          "author": "None"
+        }
+      },
+      "layout": {
+        "hidden": false,
+        "width": 11.0,
+        "is_spacer": false
+      }
+    },
+    "rmt_ax_marketing_emr_j_dd": {
+      "index": 108,
+      "letter": "DD",
+      "key": "rmt_ax_marketing_emr_j_dd",
+      "header": {
+        "metric": "RMT \nAx",
+        "focus": "Marketing",
+        "source": "EMR",
+        "role": "J",
+        "top_group": null,
+        "comment": {
+          "text": "======\nID#AAAB5DgiDf0\n    (2026-04-29 16:56:49)\nEnter the total number of Assessments completed for the service for a given week",
+          "author": "None"
+        }
+      },
+      "layout": {
+        "hidden": false,
+        "width": 7.25,
+        "is_spacer": false
+      }
+    },
+    "rmt_tx_commitment_emr_j_de": {
+      "index": 109,
+      "letter": "DE",
+      "key": "rmt_tx_commitment_emr_j_de",
+      "header": {
+        "metric": "RMT \nTx",
+        "focus": "Commitment",
+        "source": "EMR",
+        "role": "J",
+        "top_group": null,
+        "comment": {
+          "text": "======\nID#AAAB5DgiDhI\n    (2026-04-29 16:56:49)\nEnter the total number of treatments completed for the service for a given week",
+          "author": "None"
+        }
+      },
+      "layout": {
+        "hidden": false,
+        "width": 9.88,
+        "is_spacer": false
+      }
+    },
+    "pva_4_wk_avg_commitment_formula_j_df": {
+      "index": 110,
+      "letter": "DF",
+      "key": "pva_4_wk_avg_commitment_formula_j_df",
+      "header": {
+        "metric": "PVA \n(4 wk avg)",
+        "focus": "Commitment",
+        "source": "Formula",
+        "role": "J",
+        "top_group": null,
+        "comment": {
+          "text": "======\nID#AAAB5DgiDgA\n    (2026-04-29 16:56:49)\nPVA (Patient Visit Average) \n\nShows the average number of treatments sessions per Assessment completed for the service for a running 4 week average",
+          "author": "None"
+        }
+      },
+      "layout": {
+        "hidden": false,
+        "width": 11.5,
+        "is_spacer": false
+      }
+    },
+    "rmt_available_slots_commitment_emr_j_dg": {
+      "index": 111,
+      "letter": "DG",
+      "key": "rmt_available_slots_commitment_emr_j_dg",
+      "header": {
+        "metric": "RMT Available slots",
+        "focus": "Commitment",
+        "source": "EMR",
+        "role": "J",
+        "top_group": null,
+        "comment": {
+          "text": "======\nID#AAAB5DgiDgU\n    (2026-04-29 16:56:49)\nEnter the total number of available appointments for the service for a given week\n\nNote: This is number of appointments NOT hours",
+          "author": "None"
+        }
+      },
+      "layout": {
+        "hidden": true,
+        "width": 11.0,
+        "is_spacer": false
+      }
+    },
+    "rmt_hours_available_caseload_emr_j_dh": {
+      "index": 112,
+      "letter": "DH",
+      "key": "rmt_hours_available_caseload_emr_j_dh",
+      "header": {
+        "metric": "RMT Hours Available",
+        "focus": "Caseload",
+        "source": "EMR",
+        "role": "J",
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 9.88,
+        "is_spacer": false
+      }
+    },
+    "rmt_booked_hours_caseload_emr_j_di": {
+      "index": 113,
+      "letter": "DI",
+      "key": "rmt_booked_hours_caseload_emr_j_di",
+      "header": {
+        "metric": "RMT BOOKED hours",
+        "focus": "Caseload",
+        "source": "EMR",
+        "role": "J",
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    },
+    "rmt_arrived_slots_commitment_emr_j_dj": {
+      "index": 114,
+      "letter": "DJ",
+      "key": "rmt_arrived_slots_commitment_emr_j_dj",
+      "header": {
+        "metric": "RMT Arrived slots",
+        "focus": "Commitment",
+        "source": "EMR",
+        "role": "J",
+        "top_group": null,
+        "comment": {
+          "text": "======\nID#AAAB5DgiDh0\n    (2026-04-29 16:56:49)\nEnter the total number of booked appointments (Ax + Tx) for the service for a given week\n\nNote: This is number of appointments NOT hours",
+          "author": "None"
+        }
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    },
+    "utilization_caseload_formula_j_dk": {
+      "index": 115,
+      "letter": "DK",
+      "key": "utilization_caseload_formula_j_dk",
+      "header": {
+        "metric": "Utilization",
+        "focus": "Caseload",
+        "source": "Formula",
+        "role": "J",
+        "top_group": null,
+        "comment": {
+          "text": "======\nID#AAAB5DgiDg4\n    (2026-04-29 16:56:49)\nShows the percent of available appointments that were booked for the service for a given week",
+          "author": "None"
+        }
+      },
+      "layout": {
+        "hidden": false,
+        "width": 9.25,
+        "is_spacer": false
+      }
+    },
+    "rmt_tp_given_dl": {
+      "index": 116,
+      "letter": "DL",
+      "key": "rmt_tp_given_dl",
+      "header": {
+        "metric": "RMT TP Given",
+        "focus": null,
+        "source": null,
+        "role": null,
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    },
+    "tp_utilization_dm": {
+      "index": 117,
+      "letter": "DM",
+      "key": "tp_utilization_dm",
+      "header": {
+        "metric": "TP Utilization",
+        "focus": null,
+        "source": null,
+        "role": null,
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    },
+    "dn": {
+      "index": 118,
+      "letter": "DN",
+      "key": "dn",
+      "header": {
+        "metric": null,
+        "focus": null,
+        "source": null,
+        "role": null,
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 2.13,
+        "is_spacer": true
+      }
+    },
+    "chiro_total_revenue_financial_emr_j_do": {
+      "index": 119,
+      "letter": "DO",
+      "key": "chiro_total_revenue_financial_emr_j_do",
+      "header": {
+        "metric": "CHIRO \nTotal Revenue",
+        "focus": "Financial",
+        "source": "EMR",
+        "role": "J",
+        "top_group": null,
+        "comment": {
+          "text": "======\nID#AAAB5DgiDfc\n    (2026-04-29 16:56:49)\nEnter the total amount of revenue billed for the service for a given week",
+          "author": "None"
+        }
+      },
+      "layout": {
+        "hidden": false,
+        "width": 8.63,
+        "is_spacer": false
+      }
+    },
+    "chiro_ax_marketing_emr_j_dp": {
+      "index": 120,
+      "letter": "DP",
+      "key": "chiro_ax_marketing_emr_j_dp",
+      "header": {
+        "metric": "CHIRO\nAx",
+        "focus": "Marketing",
+        "source": "EMR",
+        "role": "J",
+        "top_group": null,
+        "comment": {
+          "text": "======\nID#AAAB5DgiDfw\n    (2026-04-29 16:56:49)\nEnter the total number of Assessments completed for the service for a given week",
+          "author": "None"
+        }
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    },
+    "chiro_tx_commitment_emr_j_dq": {
+      "index": 121,
+      "letter": "DQ",
+      "key": "chiro_tx_commitment_emr_j_dq",
+      "header": {
+        "metric": "CHIRO\nTx",
+        "focus": "Commitment",
+        "source": "EMR",
+        "role": "J",
+        "top_group": null,
+        "comment": {
+          "text": "======\nID#AAAB5DgiDfY\n    (2026-04-29 16:56:49)\nEnter the total number of treatments completed for the service for a given week",
+          "author": "None"
+        }
+      },
+      "layout": {
+        "hidden": false,
+        "width": 9.88,
+        "is_spacer": false
+      }
+    },
+    "pva_4_wk_avg_commitment_formula_j_dr": {
+      "index": 122,
+      "letter": "DR",
+      "key": "pva_4_wk_avg_commitment_formula_j_dr",
+      "header": {
+        "metric": "PVA \n(4 wk avg)",
+        "focus": "Commitment",
+        "source": "Formula",
+        "role": "J",
+        "top_group": null,
+        "comment": {
+          "text": "======\nID#AAAB5DgiDhU\n    (2026-04-29 16:56:49)\nPVA (Patient Visit Average) \n\nShows the average number of treatments sessions per Assessment completed for the service for a running 4 week average",
+          "author": "None"
+        }
+      },
+      "layout": {
+        "hidden": false,
+        "width": 9.5,
+        "is_spacer": false
+      }
+    },
+    "chiro_available_slots_commitment_emr_j_ds": {
+      "index": 123,
+      "letter": "DS",
+      "key": "chiro_available_slots_commitment_emr_j_ds",
+      "header": {
+        "metric": "CHIRO Available slots",
+        "focus": "Commitment",
+        "source": "EMR",
+        "role": "J",
+        "top_group": null,
+        "comment": {
+          "text": "======\nID#AAAB5DgiDiQ\n    (2026-04-29 16:56:49)\nEnter the total number of available appointments for the service for a given week\n\nNote: This is number of appointments NOT hours",
+          "author": "None"
+        }
+      },
+      "layout": {
+        "hidden": true,
+        "width": 9.5,
+        "is_spacer": false
+      }
+    },
+    "chiro_hours_available_caseload_emr_j_dt": {
+      "index": 124,
+      "letter": "DT",
+      "key": "chiro_hours_available_caseload_emr_j_dt",
+      "header": {
+        "metric": "Chiro Hours Available",
+        "focus": "Caseload",
+        "source": "EMR",
+        "role": "J",
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 10.25,
+        "is_spacer": false
+      }
+    },
+    "chiro_booked_hours_caseload_emr_j_du": {
+      "index": 125,
+      "letter": "DU",
+      "key": "chiro_booked_hours_caseload_emr_j_du",
+      "header": {
+        "metric": "Chiro BOOKED hours",
+        "focus": "Caseload",
+        "source": "EMR",
+        "role": "J",
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    },
+    "chiro_arrived_slots_commitment_emr_j_dv": {
+      "index": 126,
+      "letter": "DV",
+      "key": "chiro_arrived_slots_commitment_emr_j_dv",
+      "header": {
+        "metric": "CHIRO Arrived slots",
+        "focus": "Commitment",
+        "source": "EMR",
+        "role": "J",
+        "top_group": null,
+        "comment": {
+          "text": "======\nID#AAAB5DgiDfE\n    (2026-04-29 16:56:49)\nEnter the total number of booked appointments (Ax + Tx) for the service for a given week\n\nNote: This is number of appointments NOT hours",
+          "author": "None"
+        }
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    },
+    "utilization_caseload_formula_j_dw": {
+      "index": 127,
+      "letter": "DW",
+      "key": "utilization_caseload_formula_j_dw",
+      "header": {
+        "metric": "Utilization",
+        "focus": "Caseload",
+        "source": "Formula",
+        "role": "J",
+        "top_group": null,
+        "comment": {
+          "text": "======\nID#AAAB5DgiDgc\n    (2026-04-29 16:56:49)\nShows the percent of available appointments that were booked for the service for a given week",
+          "author": "None"
+        }
+      },
+      "layout": {
+        "hidden": false,
+        "width": 8.63,
+        "is_spacer": false
+      }
+    },
+    "chiro_tp_given_dx": {
+      "index": 128,
+      "letter": "DX",
+      "key": "chiro_tp_given_dx",
+      "header": {
+        "metric": "CHIRO TP Given",
+        "focus": null,
+        "source": null,
+        "role": null,
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 9.25,
+        "is_spacer": false
+      }
+    },
+    "tp_utilization_dy": {
+      "index": 129,
+      "letter": "DY",
+      "key": "tp_utilization_dy",
+      "header": {
+        "metric": "TP Utilization",
+        "focus": null,
+        "source": null,
+        "role": null,
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    },
+    "dz": {
+      "index": 130,
+      "letter": "DZ",
+      "key": "dz",
+      "header": {
+        "metric": null,
+        "focus": null,
+        "source": null,
+        "role": null,
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 2.13,
+        "is_spacer": true
+      }
+    },
+    "pelvic_health_total_revenue_financial_emr_j_ea": {
+      "index": 131,
+      "letter": "EA",
+      "key": "pelvic_health_total_revenue_financial_emr_j_ea",
+      "header": {
+        "metric": "Pelvic Health\nTotal Revenue",
+        "focus": "Financial",
+        "source": "EMR",
+        "role": "J",
+        "top_group": null,
+        "comment": {
+          "text": "======\nID#AAAB5DgiDfo\n    (2026-04-29 16:56:49)\nEnter the total amount of revenue billed for the service for a given week",
+          "author": "None"
+        }
+      },
+      "layout": {
+        "hidden": false,
+        "width": 9.75,
+        "is_spacer": false
+      }
+    },
+    "pelvic_health_ax_marketing_emr_j_eb": {
+      "index": 132,
+      "letter": "EB",
+      "key": "pelvic_health_ax_marketing_emr_j_eb",
+      "header": {
+        "metric": "Pelvic Health\nAx",
+        "focus": "Marketing",
+        "source": "EMR",
+        "role": "J",
+        "top_group": null,
+        "comment": {
+          "text": "======\nID#AAAB5DgiDhc\n    (2026-04-29 16:56:49)\nEnter the total number of Assessments completed for the service for a given week",
+          "author": "None"
+        }
+      },
+      "layout": {
+        "hidden": false,
+        "width": 8.63,
+        "is_spacer": false
+      }
+    },
+    "pelvic_health_tx_commitment_emr_j_ec": {
+      "index": 133,
+      "letter": "EC",
+      "key": "pelvic_health_tx_commitment_emr_j_ec",
+      "header": {
+        "metric": "Pelvic Health\nTx",
+        "focus": "Commitment",
+        "source": "EMR",
+        "role": "J",
+        "top_group": null,
+        "comment": {
+          "text": "======\nID#AAAB5DgiDgI\n    (2026-04-29 16:56:49)\nEnter the total number of treatments completed for the service for a given week",
+          "author": "None"
+        }
+      },
+      "layout": {
+        "hidden": false,
+        "width": 10.13,
+        "is_spacer": false
+      }
+    },
+    "pva_4_wk_avg_commitment_formula_j_ed": {
+      "index": 134,
+      "letter": "ED",
+      "key": "pva_4_wk_avg_commitment_formula_j_ed",
+      "header": {
+        "metric": "PVA \n(4 wk avg)",
+        "focus": "Commitment",
+        "source": "Formula",
+        "role": "J",
+        "top_group": null,
+        "comment": {
+          "text": "======\nID#AAAB5DgiDhA\n    (2026-04-29 16:56:49)\nPVA (Patient Visit Average) \n\nShows the average number of treatments sessions per Assessment completed for the service for a running 4 week average",
+          "author": "None"
+        }
+      },
+      "layout": {
+        "hidden": false,
+        "width": 8.63,
+        "is_spacer": false
+      }
+    },
+    "ee": {
+      "index": 135,
+      "letter": "EE",
+      "key": "ee",
+      "header": {
+        "metric": null,
+        "focus": null,
+        "source": null,
+        "role": null,
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 2.13,
+        "is_spacer": true
+      }
+    },
+    "true_pva_average_ef": {
+      "index": 136,
+      "letter": "EF",
+      "key": "true_pva_average_ef",
+      "header": {
+        "metric": "True PVA Average",
+        "focus": null,
+        "source": null,
+        "role": null,
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 8.63,
+        "is_spacer": false
+      }
+    },
+    "utilization_eg": {
+      "index": 137,
+      "letter": "EG",
+      "key": "utilization_eg",
+      "header": {
+        "metric": "Utilization",
+        "focus": null,
+        "source": null,
+        "role": null,
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    },
+    "eh": {
+      "index": 138,
+      "letter": "EH",
+      "key": "eh",
+      "header": {
+        "metric": null,
+        "focus": null,
+        "source": null,
+        "role": null,
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": false,
+        "width": 2.13,
+        "is_spacer": true
+      }
+    },
+    "pva_average_ei": {
+      "index": 139,
+      "letter": "EI",
+      "key": "pva_average_ei",
+      "header": {
+        "metric": "PVA AVERAGE",
+        "focus": null,
+        "source": null,
+        "role": "",
+        "top_group": null,
+        "comment": null
+      },
+      "layout": {
+        "hidden": true,
+        "width": 8.63,
+        "is_spacer": false
+      }
+    },
+    "pelvic_health_available_slots_commitment_emr_ej": {
+      "index": 140,
+      "letter": "EJ",
+      "key": "pelvic_health_available_slots_commitment_emr_ej",
+      "header": {
+        "metric": "Pelvic Health Available slots",
+        "focus": "Commitment",
+        "source": "EMR",
+        "role": null,
+        "top_group": null,
+        "comment": {
+          "text": "======\nID#AAAB5DgiDiY\n    (2026-04-29 16:56:49)\nEnter the total number of available appointments for the service for a given week\n\nNote: This is number of appointments NOT hours",
+          "author": "None"
+        }
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    },
+    "pelvic_health_arrived_slots_commitment_emr_ek": {
+      "index": 141,
+      "letter": "EK",
+      "key": "pelvic_health_arrived_slots_commitment_emr_ek",
+      "header": {
+        "metric": "Pelvic Health Arrived slots",
+        "focus": "Commitment",
+        "source": "EMR",
+        "role": null,
+        "top_group": null,
+        "comment": {
+          "text": "======\nID#AAAB5DgiDgw\n    (2026-04-29 16:56:49)\nEnter the total number of booked appointments (Ax + Tx) for the service for a given week\n\nNote: This is number of appointments NOT hours",
+          "author": "None"
+        }
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    },
+    "utilization_caseload_formula_el": {
+      "index": 142,
+      "letter": "EL",
+      "key": "utilization_caseload_formula_el",
+      "header": {
+        "metric": "Utilization",
+        "focus": "Caseload",
+        "source": "Formula",
+        "role": null,
+        "top_group": null,
+        "comment": {
+          "text": "======\nID#AAAB5DgiDgg\n    (2026-04-29 16:56:49)\nShows the percent of available appointments that were booked for the service for a given week",
+          "author": "None"
+        }
+      },
+      "layout": {
+        "hidden": false,
+        "width": 13.0,
+        "is_spacer": false
+      }
+    }
+  },
+  "targets_and_notes": {
+    "row_6": {
+      "row_index": 6,
+      "row_label": "...+",
+      "metrics": {
+        "total_revenue_all_services_financial_emr_j_b": {
+          "value": "Target",
+          "display_type": "s",
+          "number_format": "General"
+        }
+      }
+    },
+    "row_7": {
+      "row_index": 7,
+      "row_label": 6.0,
+      "metrics": {
+        "total_revenue_all_services_financial_emr_j_b": {
+          "value": "`",
+          "display_type": "s",
+          "number_format": "General"
+        },
+        "nar_collected_at_ax_tx_plan_formula_j_as": {
+          "value": "100% Target",
+          "display_type": "s",
+          "number_format": "General"
+        },
+        "booked_prescribed_total_tx_plan_formula_j_au": {
+          "value": "Target = 75%",
+          "display_type": "s",
+          "number_format": "General"
+        },
+        "tx_plan_used_tx_plan_nar_j_aw": {
+          "value": "Target = 80%",
+          "display_type": "s",
+          "number_format": "General"
+        },
+        "pt_ax_marketing_emr_j_ck": {
+          "value": "Formula",
+          "display_type": "s",
+          "number_format": "General"
+        },
+        "pt_tx_commitment_emr_j_cl": {
+          "value": 426,
+          "display_type": "f",
+          "number_format": "General",
+          "formula": "=CR7*2",
+          "value_source": "cached_formula_result"
+        },
+        "pva_4_wk_avg_commitment_formula_j_cr": {
+          "value": 213,
+          "display_type": "f",
+          "number_format": "General",
+          "formula": "=35+35+38+35+35+35",
+          "value_source": "cached_formula_result"
+        },
+        "pt_available_appts_caseload_estimate_j_cs": {
+          "value": "Single (2/hr) Team (4/hr )",
+          "display_type": "s",
+          "number_format": "General",
+          "comment": {
+            "text": "======\nID#AAAB5DgiDiA\n    (2026-04-29 16:56:49)\nDo it based on the hours worked X below\n\nSingle 2/hour\nAdd kine as 2/hour slot (as if they are a physio)\nTeam 4/hour",
+            "author": "None"
+          }
+        },
+        "pt_arrived_appts_caseload_emr_j_cw": {
+          "value": " ",
+          "display_type": "s",
+          "number_format": "General"
+        },
+        "utilization_with_kines_caseload_formula_j_cx": {
+          "value": "Target = 60%",
+          "display_type": "s",
+          "number_format": "General"
+        },
+        "rmt_ax_marketing_emr_j_dd": {
+          "value": 3062.5,
+          "display_type": "n",
+          "number_format": "#,##0.00"
+        },
+        "rmt_hours_available_caseload_emr_j_dh": {
+          "value": "Total Available = 32",
+          "display_type": "s",
+          "number_format": "General"
+        },
+        "chiro_hours_available_caseload_emr_j_dt": {
+          "value": "Total Available = 34",
+          "display_type": "s",
+          "number_format": "General"
+        },
+        "pelvic_health_ax_marketing_emr_j_eb": {
+          "value": "Target = 1",
+          "display_type": "s",
+          "number_format": "General"
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "row_index": 8,
+      "period": {
+        "date": "2026-02-16"
+      },
+      "metrics": {
+        "total_revenue_all_services_financial_emr_j_b": {
+          "value": 40454.28,
+          "display_type": "n",
+          "number_format": "\"$\"#,##0"
+        },
+        "total_payments_all_services_collection_emr_j_h": {
+          "value": 48464.61,
+          "display_type": "n",
+          "number_format": "\"$\"#,##0"
+        },
+        "revenue_collected_4_wk_avg_collection_ratio_j_i": {
+          "value": 1.00441053,
+          "display_type": "f",
+          "number_format": "0%",
+          "formula": "=if(B8=\"\",\"Formula\",sum(H8:H10)/sum(B8:B10))",
+          "value_source": "cached_formula_result"
+        },
+        "ar_90_days_collection_emr_j_j": {
+          "value": 0.0,
+          "display_type": "n",
+          "number_format": "\"$\"#,##0.00"
+        },
+        "total_ar_collection_emr_j_k": {
+          "value": 56578.43,
+          "display_type": "n",
+          "number_format": "\"$\"#,##0.00"
+        },
+        "online_bookings_via_jane_bookings_emr_j_l": {
+          "value": 36.0,
+          "display_type": "n",
+          "number_format": "General"
+        },
+        "total_ax_all_services_marketing_emr_j_o": {
+          "value": 42.0,
+          "display_type": "n",
+          "number_format": "General"
+        },
+        "ax_4_week_avg_marketing_gs_j_p": {
+          "value": 50.66666667,
+          "display_type": "f",
+          "number_format": "0",
+          "formula": "=AVERAGE(O8:O10)",
+          "value_source": "cached_formula_result"
+        },
+        "of_rx_clinic_wide_caseload_emr_j_q": {
+          "value": 377,
+          "display_type": "f",
+          "number_format": "General",
+          "formula": "=450-19-54",
+          "value_source": "cached_formula_result"
+        },
+        "clinic_pva_r": {
+          "value": 7.440789474,
+          "display_type": "f",
+          "number_format": "0.0",
+          "formula": "=Q8/P8",
+          "value_source": "cached_formula_result"
+        },
+        "u": {
+          "value": 498.0,
+          "display_type": "n",
+          "number_format": "General"
+        },
+        "submitted_treatment_plan_jane_j_v": {
+          "value": 498.0,
+          "display_type": "n",
+          "number_format": "#,##0"
+        },
+        "unsubmitted_treatment_plan_jane_j_w": {
+          "value": 100.0,
+          "display_type": "n",
+          "number_format": "#,##0"
+        },
+        "cancelled_total_ax_new_clients_emr_j_y": {
+          "value": 14.0,
+          "display_type": "n",
+          "number_format": "#,##0"
+        },
+        "cancelled_ax_online_online_emr_j_z": {
+          "value": 0.0,
+          "display_type": "n",
+          "number_format": "#,##0"
+        },
+        "cancelled_ax_online_online_emr_j_aa": {
+          "value": 0.0,
+          "display_type": "n",
+          "number_format": "0%"
+        },
+        "cancellation_caseload_emr_j_ac": {
+          "value": 0.1707317073,
+          "display_type": "f",
+          "number_format": "0%",
+          "formula": "=77/(77+374)",
+          "value_source": "cached_formula_result"
+        },
+        "google_reviews_marketing_google_j_ah": {
+          "value": 1227.0,
+          "display_type": "n",
+          "number_format": "General"
+        },
+        "total_calls_5530_phone_callhero_j_aj": {
+          "value": 255.0,
+          "display_type": "n",
+          "number_format": "General"
+        },
+        "missed_calls_phone_callhero_j_ak": {
+          "value": 17.0,
+          "display_type": "n",
+          "number_format": "General"
+        },
+        "answer_rate_answer_callhero_j_al": {
+          "value": 0.93,
+          "display_type": "n",
+          "number_format": "0%"
+        },
+        "booking_rate_book_callhero_j_am": {
+          "value": 0.69,
+          "display_type": "n",
+          "number_format": "0%"
+        },
+        "nbo_phone_callhero_j_an": {
+          "value": 26.0,
+          "display_type": "n",
+          "number_format": "General"
+        },
+        "dnb_phone_callhero_j_ao": {
+          "value": 8.0,
+          "display_type": "n",
+          "number_format": "0"
+        },
+        "winback_ax_only_phone_callhero_j_ap": {
+          "value": 0.0,
+          "display_type": "n",
+          "number_format": "0"
+        },
+        "nar_collected_at_ax_tx_plan_nar_j_ar": {
+          "value": 39.0,
+          "display_type": "n",
+          "number_format": "0"
+        },
+        "nar_collected_at_ax_tx_plan_formula_j_as": {
+          "value": 0.9285714286,
+          "display_type": "f",
+          "number_format": "0%",
+          "formula": "=AR8/O8",
+          "value_source": "cached_formula_result"
+        },
+        "average_prescribed_tx_plan_nar_j_at": {
+          "value": "2.87",
+          "display_type": "s",
+          "number_format": "@"
+        },
+        "booked_prescribed_total_tx_plan_formula_j_au": {
+          "value": 0.5357142857,
+          "display_type": "f",
+          "number_format": "0%",
+          "formula": "=60/112",
+          "value_source": "cached_formula_result"
+        },
+        "of_tx_plan_given_tx_plan_nar_j_av": {
+          "value": 20.0,
+          "display_type": "n",
+          "number_format": "0"
+        },
+        "tx_plan_used_tx_plan_nar_j_aw": {
+          "value": 0.4761904762,
+          "display_type": "f",
+          "number_format": "0%",
+          "formula": "=AV8/O8",
+          "value_source": "cached_formula_result"
+        }
+      }
+    },
+    {
+      "row_index": 9,
+      "period": {
+        "date": "2026-02-09"
+      },
+      "metrics": {
+        "total_revenue_all_services_financial_emr_j_b": {
+          "value": 42360.64,
+          "display_type": "n",
+          "number_format": "\"$\"#,##0"
+        },
+        "total_payments_all_services_collection_emr_j_h": {
+          "value": 34022.04,
+          "display_type": "n",
+          "number_format": "\"$\"#,##0"
+        },
+        "revenue_collected_4_wk_avg_collection_ratio_j_i": {
+          "value": 0.9083875359,
+          "display_type": "f",
+          "number_format": "0%",
+          "formula": "=if(B9=\"\",\"Formula\",sum(H9:H10)/sum(B9:B10))",
+          "value_source": "cached_formula_result"
+        },
+        "ar_90_days_collection_emr_j_j": {
+          "value": 182.0,
+          "display_type": "n",
+          "number_format": "\"$\"#,##0.00"
+        },
+        "total_ar_collection_emr_j_k": {
+          "value": 65386.72,
+          "display_type": "n",
+          "number_format": "\"$\"#,##0.00"
+        },
+        "online_bookings_via_jane_bookings_emr_j_l": {
+          "value": 45.0,
+          "display_type": "n",
+          "number_format": "General"
+        },
+        "total_ax_all_services_marketing_emr_j_o": {
+          "value": 54.0,
+          "display_type": "n",
+          "number_format": "General"
+        },
+        "ax_4_week_avg_marketing_gs_j_p": {
+          "value": 55,
+          "display_type": "f",
+          "number_format": "0",
+          "formula": "=AVERAGE(O9:O10)",
+          "value_source": "cached_formula_result"
+        },
+        "of_rx_clinic_wide_caseload_emr_j_q": {
+          "value": 377,
+          "display_type": "f",
+          "number_format": "General",
+          "formula": "=450-19-54",
+          "value_source": "cached_formula_result"
+        },
+        "clinic_pva_r": {
+          "value": 6.854545455,
+          "display_type": "f",
+          "number_format": "0.0",
+          "formula": "=Q9/P9",
+          "value_source": "cached_formula_result"
+        },
+        "submitted_treatment_plan_jane_j_v": {
+          "value": 669.0,
+          "display_type": "n",
+          "number_format": "#,##0"
+        },
+        "unsubmitted_treatment_plan_jane_j_w": {
+          "value": 129.0,
+          "display_type": "n",
+          "number_format": "#,##0"
+        },
+        "cancelled_total_ax_new_clients_emr_j_y": {
+          "value": 8.0,
+          "display_type": "n",
+          "number_format": "#,##0"
+        },
+        "cancelled_ax_online_online_emr_j_z": {
+          "value": 0.0,
+          "display_type": "n",
+          "number_format": "#,##0"
+        },
+        "cancelled_ax_online_online_emr_j_aa": {
+          "value": 0.0,
+          "display_type": "n",
+          "number_format": "0%"
+        },
+        "cancellation_caseload_emr_j_ac": {
+          "value": 0.1149897331,
+          "display_type": "f",
+          "number_format": "0%",
+          "formula": "=56/(56+431)",
+          "value_source": "cached_formula_result"
+        },
+        "of_fall_offs_total_caseload_emr_j_ad": {
+          "value": 113.0,
+          "display_type": "n",
+          "number_format": "General"
+        },
+        "fb_reviews_marketing_facebook_j_ag": {
+          "value": 0.0,
+          "display_type": "n",
+          "number_format": "General"
+        },
+        "google_reviews_marketing_google_j_ah": {
+          "value": 1224.0,
+          "display_type": "n",
+          "number_format": "General"
+        },
+        "total_calls_5530_phone_callhero_j_aj": {
+          "value": 281.0,
+          "display_type": "n",
+          "number_format": "General"
+        },
+        "missed_calls_phone_callhero_j_ak": {
+          "value": 15.0,
+          "display_type": "n",
+          "number_format": "General"
+        },
+        "answer_rate_answer_callhero_j_al": {
+          "value": 0.94,
+          "display_type": "n",
+          "number_format": "0%"
+        },
+        "booking_rate_book_callhero_j_am": {
+          "value": 0.73,
+          "display_type": "n",
+          "number_format": "0%"
+        },
+        "nbo_phone_callhero_j_an": {
+          "value": 26.0,
+          "display_type": "n",
+          "number_format": "General"
+        },
+        "dnb_phone_callhero_j_ao": {
+          "value": 7.0,
+          "display_type": "n",
+          "number_format": "0"
+        },
+        "winback_ax_only_phone_callhero_j_ap": {
+          "value": 0.0,
+          "display_type": "n",
+          "number_format": "0"
+        },
+        "nar_collected_at_ax_tx_plan_nar_j_ar": {
+          "value": 56.0,
+          "display_type": "n",
+          "number_format": "0"
+        },
+        "nar_collected_at_ax_tx_plan_formula_j_as": {
+          "value": 1.037037037,
+          "display_type": "f",
+          "number_format": "0%",
+          "formula": "=AR9/O9",
+          "value_source": "cached_formula_result"
+        },
+        "average_prescribed_tx_plan_nar_j_at": {
+          "value": "3.26",
+          "display_type": "s",
+          "number_format": "@"
+        },
+        "booked_prescribed_total_tx_plan_formula_j_au": {
+          "value": 0.5433526012,
+          "display_type": "f",
+          "number_format": "0%",
+          "formula": "=94/173",
+          "value_source": "cached_formula_result"
+        },
+        "of_tx_plan_given_tx_plan_nar_j_av": {
+          "value": 30.0,
+          "display_type": "n",
+          "number_format": "0"
+        },
+        "tx_plan_used_tx_plan_nar_j_aw": {
+          "value": 0.5555555556,
+          "display_type": "f",
+          "number_format": "0%",
+          "formula": "=AV9/O9",
+          "value_source": "cached_formula_result"
+        },
+        "pt_total_revenue_financial_emr_j_cj": {
+          "value": 36099.38,
+          "display_type": "n",
+          "number_format": "$0,0"
+        },
+        "pt_ax_marketing_emr_j_ck": {
+          "value": 47.0,
+          "display_type": "n",
+          "number_format": "0"
+        },
+        "pt_tx_commitment_emr_j_cl": {
+          "value": 319,
+          "display_type": "f",
+          "number_format": "General",
+          "formula": "=382-16-47",
+          "value_source": "cached_formula_result"
+        },
+        "pt_ahs_ax_ahs_emr_j_cm": {
+          "value": 10.0,
+          "display_type": "n",
+          "number_format": "0"
+        },
+        "of_total_ax_ahs_ahs_emr_j_cn": {
+          "value": 0.2127659574,
+          "display_type": "f",
+          "number_format": "0%",
+          "formula": "=CM9/CK9",
+          "value_source": "cached_formula_result"
+        },
+        "pt_ahs_tx_total_ahs_emr_j_co": {
+          "value": 37.0,
+          "display_type": "n",
+          "number_format": "General"
+        },
+        "pt_ahs_ax_hip_knee_class_ahs_emr_j_cp": {
+          "value": 5.0,
+          "display_type": "n",
+          "number_format": "0"
+        },
+        "pt_ahs_tx_hip_knee_class_ahs_emr_j_cq": {
+          "value": 5.0,
+          "display_type": "n",
+          "number_format": "General"
+        },
+        "pva_4_wk_avg_commitment_formula_j_cr": {
+          "value": 6.434782609,
+          "display_type": "f",
+          "number_format": "0.0",
+          "formula": "=sum(CL9:CL10)/sum(CK9:CK10)",
+          "value_source": "cached_formula_result"
+        },
+        "pt_total_available_hours_total_caseload_emr_j_ct": {
+          "value": 290.25,
+          "display_type": "f",
+          "number_format": "0",
+          "formula": "=338\n-47.75",
+          "value_source": "cached_formula_result"
+        },
+        "pt_total_available_hours_pt_only_caseload_emr_j_cu": {
+          "value": 172.5,
+          "display_type": "f",
+          "number_format": "0",
+          "formula": "=189.25\n-16.75",
+          "value_source": "cached_formula_result"
+        },
+        "pt_total_booked_hours_caseload_emr_j_cv": {
+          "value": 166.75,
+          "display_type": "n",
+          "number_format": "0"
+        },
+        "pt_arrived_appts_caseload_emr_j_cw": {
+          "value": 382.0,
+          "display_type": "n",
+          "number_format": "0"
+        },
+        "utilization_with_kines_caseload_formula_j_cx": {
+          "value": 0.5745047373,
+          "display_type": "f",
+          "number_format": "0%",
+          "formula": "=CV9/CT9",
+          "value_source": "cached_formula_result"
+        },
+        "utilization_without_kines_caseload_formula_j_cy": {
+          "value": 0.9666666667,
+          "display_type": "f",
+          "number_format": "0%",
+          "formula": "=CV9/CU9",
+          "value_source": "cached_formula_result"
+        },
+        "pt_tp_given_cz": {
+          "value": 30.0,
+          "display_type": "n",
+          "number_format": "#,##0"
+        },
+        "tp_utilization_da": {
+          "value": 0.6382978723,
+          "display_type": "f",
+          "number_format": "0%",
+          "formula": "=CZ9/CK9",
+          "value_source": "cached_formula_result"
+        },
+        "rmt_total_revenue_financial_emr_j_dc": {
+          "value": 355.0,
+          "display_type": "n",
+          "number_format": "\"$\"#,##0"
+        },
+        "rmt_ax_marketing_emr_j_dd": {
+          "value": 1.0,
+          "display_type": "n",
+          "number_format": "0"
+        },
+        "rmt_tx_commitment_emr_j_de": {
+          "value": 2.0,
+          "display_type": "n",
+          "number_format": "General"
+        },
+        "pva_4_wk_avg_commitment_formula_j_df": {
+          "value": 2.333333333,
+          "display_type": "f",
+          "number_format": "0.00",
+          "formula": "=if(DD9=\"\",\"Formula\",sum(DE9:DE10)/sum(DD9:DD10))",
+          "value_source": "cached_formula_result"
+        },
+        "rmt_hours_available_caseload_emr_j_dh": {
+          "value": 3.75,
+          "display_type": "n",
+          "number_format": "0"
+        },
+        "rmt_booked_hours_caseload_emr_j_di": {
+          "value": 4.0,
+          "display_type": "n",
+          "number_format": "0"
+        },
+        "rmt_arrived_slots_commitment_emr_j_dj": {
+          "value": 3.0,
+          "display_type": "n",
+          "number_format": "0"
+        },
+        "utilization_caseload_formula_j_dk": {
+          "value": 1.066666667,
+          "display_type": "f",
+          "number_format": "0%",
+          "formula": "=DI9/DH9",
+          "value_source": "cached_formula_result"
+        },
+        "rmt_tp_given_dl": {
+          "value": 0.0,
+          "display_type": "n",
+          "number_format": "#,##0"
+        },
+        "tp_utilization_dm": {
+          "value": 0.0,
+          "display_type": "n",
+          "number_format": "0%"
+        },
+        "chiro_total_revenue_financial_emr_j_do": {
+          "value": 4458.9,
+          "display_type": "n",
+          "number_format": "\"$\"#,##0"
+        },
+        "chiro_ax_marketing_emr_j_dp": {
+          "value": 4.0,
+          "display_type": "n",
+          "number_format": "0"
+        },
+        "chiro_tx_commitment_emr_j_dq": {
+          "value": 48,
+          "display_type": "f",
+          "number_format": "General",
+          "formula": "=55-7",
+          "value_source": "cached_formula_result"
+        },
+        "pva_4_wk_avg_commitment_formula_j_dr": {
+          "value": 10.2,
+          "display_type": "f",
+          "number_format": "0.00",
+          "formula": "=sum(DQ9:DQ10)/sum(DP9:DP10)",
+          "value_source": "cached_formula_result"
+        },
+        "chiro_hours_available_caseload_emr_j_dt": {
+          "value": 28.25,
+          "display_type": "f",
+          "number_format": "0",
+          "formula": "=31\n-2.75",
+          "value_source": "cached_formula_result"
+        },
+        "chiro_booked_hours_caseload_emr_j_du": {
+          "value": 25.25,
+          "display_type": "n",
+          "number_format": "0"
+        },
+        "chiro_arrived_slots_commitment_emr_j_dv": {
+          "value": 55.0,
+          "display_type": "n",
+          "number_format": "0"
+        },
+        "utilization_caseload_formula_j_dw": {
+          "value": 0.8938053097,
+          "display_type": "f",
+          "number_format": "0%",
+          "formula": "=DU9/DT9",
+          "value_source": "cached_formula_result"
+        },
+        "chiro_tp_given_dx": {
+          "value": 0.0,
+          "display_type": "n",
+          "number_format": "#,##0"
+        },
+        "tp_utilization_dy": {
+          "value": 0.0,
+          "display_type": "n",
+          "number_format": "0%"
+        },
+        "pelvic_health_total_revenue_financial_emr_j_ea": {
+          "value": 2355.0,
+          "display_type": "n",
+          "number_format": "\"$\"#,##0"
+        },
+        "pelvic_health_ax_marketing_emr_j_eb": {
+          "value": 2.0,
+          "display_type": "n",
+          "number_format": "0"
+        },
+        "pelvic_health_tx_commitment_emr_j_ec": {
+          "value": 17.0,
+          "display_type": "n",
+          "number_format": "General"
+        },
+        "pva_4_wk_avg_commitment_formula_j_ed": {
+          "value": 1.5,
+          "display_type": "f",
+          "number_format": "#,##0.00",
+          "formula": "=if(EB10=\"\",\"Formula\",sum(EC10)/sum(EB10))",
+          "value_source": "cached_formula_result"
+        },
+        "true_pva_average_ef": {
+          "value": 6.522522523,
+          "display_type": "f",
+          "number_format": "#,##0.00",
+          "formula": "=sum(CL9:CL10,DE9:DE10,DQ9:DQ10,EC9:EC10)/sum(CK9:CK10,DD9:DD10,DP9:DP10,EB9:EB10)",
+          "value_source": "cached_formula_result"
+        },
+        "utilization_eg": {
+          "value": 0.8449922379,
+          "display_type": "f",
+          "number_format": "0%",
+          "formula": "=AVERAGE(DW9,DK9,CX9)",
+          "value_source": "cached_formula_result"
+        }
+      }
+    },
+    {
+      "row_index": 10,
+      "period": {
+        "date": "2026-02-02"
+      },
+      "metrics": {
+        "total_revenue_all_services_financial_emr_j_b": {
+          "value": 39202.17,
+          "display_type": "n",
+          "number_format": "\"$\"#,##0"
+        },
+        "total_payments_all_services_collection_emr_j_h": {
+          "value": 40068.6,
+          "display_type": "n",
+          "number_format": "\"$\"#,##0"
+        },
+        "revenue_collected_4_wk_avg_collection_ratio_j_i": {
+          "value": 1.022101583,
+          "display_type": "f",
+          "number_format": "0%",
+          "formula": "=if(B10=\"\",\"Formula\",sum(H10)/sum(B10))",
+          "value_source": "cached_formula_result"
+        },
+        "ar_90_days_collection_emr_j_j": {
+          "value": 60.0,
+          "display_type": "n",
+          "number_format": "\"$\"#,##0.00"
+        },
+        "total_ar_collection_emr_j_k": {
+          "value": 57239.65,
+          "display_type": "n",
+          "number_format": "\"$\"#,##0.00"
+        },
+        "online_bookings_via_jane_bookings_emr_j_l": {
+          "value": 43.0,
+          "display_type": "n",
+          "number_format": "General"
+        },
+        "total_ax_all_services_marketing_emr_j_o": {
+          "value": 56.0,
+          "display_type": "n",
+          "number_format": "General"
+        },
+        "ax_4_week_avg_marketing_gs_j_p": {
+          "value": 56,
+          "display_type": "f",
+          "number_format": "0",
+          "formula": "=AVERAGE(O10)",
+          "value_source": "cached_formula_result"
+        },
+        "of_rx_clinic_wide_caseload_emr_j_q": {
+          "value": 340,
+          "display_type": "f",
+          "number_format": "General",
+          "formula": "=412-15-57",
+          "value_source": "cached_formula_result"
+        },
+        "clinic_pva_r": {
+          "value": 6.071428571,
+          "display_type": "f",
+          "number_format": "0.0",
+          "formula": "=Q10/P10",
+          "value_source": "cached_formula_result"
+        },
+        "submitted_treatment_plan_jane_j_v": {
+          "value": 599.0,
+          "display_type": "n",
+          "number_format": "#,##0"
+        },
+        "unsubmitted_treatment_plan_jane_j_w": {
+          "value": 44.0,
+          "display_type": "n",
+          "number_format": "#,##0"
+        },
+        "cancelled_total_ax_new_clients_emr_j_y": {
+          "value": 9.0,
+          "display_type": "n",
+          "number_format": "#,##0"
+        },
+        "cancelled_ax_online_online_emr_j_z": {
+          "value": 0.0,
+          "display_type": "n",
+          "number_format": "#,##0"
+        },
+        "cancelled_ax_online_online_emr_j_aa": {
+          "value": 0.0,
+          "display_type": "n",
+          "number_format": "0%"
+        },
+        "cancellation_caseload_emr_j_ac": {
+          "value": 0.1236203091,
+          "display_type": "f",
+          "number_format": "0%",
+          "formula": "=56/(56+397)",
+          "value_source": "cached_formula_result"
+        },
+        "of_fall_offs_total_caseload_emr_j_ad": {
+          "value": 103.0,
+          "display_type": "n",
+          "number_format": "General"
+        },
+        "fb_reviews_marketing_facebook_j_ag": {
+          "value": 0.0,
+          "display_type": "n",
+          "number_format": "General"
+        },
+        "google_reviews_marketing_google_j_ah": {
+          "value": 1217.0,
+          "display_type": "n",
+          "number_format": "General"
+        },
+        "total_calls_5530_phone_callhero_j_aj": {
+          "value": 282.0,
+          "display_type": "n",
+          "number_format": "General"
+        },
+        "missed_calls_phone_callhero_j_ak": {
+          "value": 16.0,
+          "display_type": "n",
+          "number_format": "General"
+        },
+        "answer_rate_answer_callhero_j_al": {
+          "value": 0.94,
+          "display_type": "n",
+          "number_format": "0%"
+        },
+        "booking_rate_book_callhero_j_am": {
+          "value": 0.78,
+          "display_type": "n",
+          "number_format": "0%"
+        },
+        "nbo_phone_callhero_j_an": {
+          "value": 33.0,
+          "display_type": "n",
+          "number_format": "General"
+        },
+        "dnb_phone_callhero_j_ao": {
+          "value": 7.0,
+          "display_type": "n",
+          "number_format": "0"
+        },
+        "winback_ax_only_phone_callhero_j_ap": {
+          "value": 2.0,
+          "display_type": "n",
+          "number_format": "0"
+        },
+        "nar_collected_at_ax_tx_plan_nar_j_ar": {
+          "value": 56.0,
+          "display_type": "n",
+          "number_format": "0"
+        },
+        "nar_collected_at_ax_tx_plan_formula_j_as": {
+          "value": 1,
+          "display_type": "f",
+          "number_format": "0%",
+          "formula": "=AR10/O10",
+          "value_source": "cached_formula_result"
+        },
+        "average_prescribed_tx_plan_nar_j_at": {
+          "value": "3.35",
+          "display_type": "s",
+          "number_format": "@"
+        },
+        "booked_prescribed_total_tx_plan_formula_j_au": {
+          "value": 0.5303867403,
+          "display_type": "f",
+          "number_format": "0%",
+          "formula": "=96/181",
+          "value_source": "cached_formula_result"
+        },
+        "of_tx_plan_given_tx_plan_nar_j_av": {
+          "value": 38.0,
+          "display_type": "n",
+          "number_format": "0"
+        },
+        "tx_plan_used_tx_plan_nar_j_aw": {
+          "value": 0.6785714286,
+          "display_type": "f",
+          "number_format": "0%",
+          "formula": "=AV10/O10",
+          "value_source": "cached_formula_result"
+        },
+        "pt_total_revenue_financial_emr_j_cj": {
+          "value": 30394.0,
+          "display_type": "n",
+          "number_format": "$0,0"
+        },
+        "pt_ax_marketing_emr_j_ck": {
+          "value": 45.0,
+          "display_type": "n",
+          "number_format": "0"
+        },
+        "pt_tx_commitment_emr_j_cl": {
+          "value": 273,
+          "display_type": "f",
+          "number_format": "General",
+          "formula": "=329-11-45",
+          "value_source": "cached_formula_result"
+        },
+        "pt_ahs_ax_ahs_emr_j_cm": {
+          "value": 11.0,
+          "display_type": "n",
+          "number_format": "0"
+        },
+        "of_total_ax_ahs_ahs_emr_j_cn": {
+          "value": 0.2444444444,
+          "display_type": "f",
+          "number_format": "0%",
+          "formula": "=CM10/CK10",
+          "value_source": "cached_formula_result"
+        },
+        "pt_ahs_tx_total_ahs_emr_j_co": {
+          "value": 37.0,
+          "display_type": "n",
+          "number_format": "General"
+        },
+        "pt_ahs_ax_hip_knee_class_ahs_emr_j_cp": {
+          "value": 2.0,
+          "display_type": "n",
+          "number_format": "0"
+        },
+        "pt_ahs_tx_hip_knee_class_ahs_emr_j_cq": {
+          "value": 6.0,
+          "display_type": "n",
+          "number_format": "General"
+        },
+        "pva_4_wk_avg_commitment_formula_j_cr": {
+          "value": 6.066666667,
+          "display_type": "f",
+          "number_format": "0.0",
+          "formula": "=sum(CL10)/sum(CK10)",
+          "value_source": "cached_formula_result"
+        },
+        "pt_total_available_hours_total_caseload_emr_j_ct": {
+          "value": 273.5,
+          "display_type": "f",
+          "number_format": "0",
+          "formula": "=313.25\n-39.75",
+          "value_source": "cached_formula_result"
+        },
+        "pt_total_available_hours_pt_only_caseload_emr_j_cu": {
+          "value": 139.25,
+          "display_type": "f",
+          "number_format": "0",
+          "formula": "=153.5\n-14.25",
+          "value_source": "cached_formula_result"
+        },
+        "pt_total_booked_hours_caseload_emr_j_cv": {
+          "value": 138.0,
+          "display_type": "n",
+          "number_format": "0"
+        },
+        "pt_arrived_appts_caseload_emr_j_cw": {
+          "value": 329.0,
+          "display_type": "n",
+          "number_format": "0"
+        },
+        "utilization_with_kines_caseload_formula_j_cx": {
+          "value": 0.5045703839,
+          "display_type": "f",
+          "number_format": "0%",
+          "formula": "=CV10/CT10",
+          "value_source": "cached_formula_result"
+        },
+        "utilization_without_kines_caseload_formula_j_cy": {
+          "value": 0.9910233393,
+          "display_type": "f",
+          "number_format": "0%",
+          "formula": "=CV10/CU10",
+          "value_source": "cached_formula_result"
+        },
+        "pt_tp_given_cz": {
+          "value": 38.0,
+          "display_type": "n",
+          "number_format": "#,##0"
+        },
+        "tp_utilization_da": {
+          "value": 0.8444444444,
+          "display_type": "f",
+          "number_format": "0%",
+          "formula": "=CZ10/CK10",
+          "value_source": "cached_formula_result"
+        },
+        "rmt_total_revenue_financial_emr_j_dc": {
+          "value": 775.5,
+          "display_type": "n",
+          "number_format": "\"$\"#,##0"
+        },
+        "rmt_ax_marketing_emr_j_dd": {
+          "value": 2.0,
+          "display_type": "n",
+          "number_format": "0"
+        },
+        "rmt_tx_commitment_emr_j_de": {
+          "value": 5.0,
+          "display_type": "n",
+          "number_format": "General"
+        },
+        "pva_4_wk_avg_commitment_formula_j_df": {
+          "value": 2.5,
+          "display_type": "f",
+          "number_format": "0.00",
+          "formula": "=if(DD10=\"\",\"Formula\",sum(DE10)/sum(DD10))",
+          "value_source": "cached_formula_result"
+        },
+        "rmt_hours_available_caseload_emr_j_dh": {
+          "value": 8,
+          "display_type": "f",
+          "number_format": "0",
+          "formula": "=8.5\n-0.5",
+          "value_source": "cached_formula_result"
+        },
+        "rmt_booked_hours_caseload_emr_j_di": {
+          "value": 8.75,
+          "display_type": "n",
+          "number_format": "0"
+        },
+        "rmt_arrived_slots_commitment_emr_j_dj": {
+          "value": 7.0,
+          "display_type": "n",
+          "number_format": "0"
+        },
+        "utilization_caseload_formula_j_dk": {
+          "value": 1.09375,
+          "display_type": "f",
+          "number_format": "0%",
+          "formula": "=DI10/DH10",
+          "value_source": "cached_formula_result"
+        },
+        "rmt_tp_given_dl": {
+          "value": 0.0,
+          "display_type": "n",
+          "number_format": "#,##0"
+        },
+        "tp_utilization_dm": {
+          "value": 0.0,
+          "display_type": "n",
+          "number_format": "0%"
+        },
+        "chiro_total_revenue_financial_emr_j_do": {
+          "value": 5649.9,
+          "display_type": "n",
+          "number_format": "\"$\"#,##0"
+        },
+        "chiro_ax_marketing_emr_j_dp": {
+          "value": 6.0,
+          "display_type": "n",
+          "number_format": "0"
+        },
+        "chiro_tx_commitment_emr_j_dq": {
+          "value": 54,
+          "display_type": "f",
+          "number_format": "General",
+          "formula": "=62-8",
+          "value_source": "cached_formula_result"
+        },
+        "pva_4_wk_avg_commitment_formula_j_dr": {
+          "value": 9,
+          "display_type": "f",
+          "number_format": "0.00",
+          "formula": "=sum(DQ10)/sum(DP10)",
+          "value_source": "cached_formula_result"
+        },
+        "chiro_hours_available_caseload_emr_j_dt": {
+          "value": 35.25,
+          "display_type": "f",
+          "number_format": "0",
+          "formula": "=37.5\n-2.25",
+          "value_source": "cached_formula_result"
+        },
+        "chiro_booked_hours_caseload_emr_j_du": {
+          "value": 30.75,
+          "display_type": "n",
+          "number_format": "0"
+        },
+        "chiro_arrived_slots_commitment_emr_j_dv": {
+          "value": 62.0,
+          "display_type": "n",
+          "number_format": "0"
+        },
+        "utilization_caseload_formula_j_dw": {
+          "value": 0.8723404255,
+          "display_type": "f",
+          "number_format": "0%",
+          "formula": "=DU10/DT10",
+          "value_source": "cached_formula_result"
+        },
+        "chiro_tp_given_dx": {
+          "value": 0.0,
+          "display_type": "n",
+          "number_format": "#,##0"
+        },
+        "tp_utilization_dy": {
+          "value": 0.0,
+          "display_type": "n",
+          "number_format": "0%"
+        },
+        "pelvic_health_total_revenue_financial_emr_j_ea": {
+          "value": 1215.0,
+          "display_type": "n",
+          "number_format": "\"$\"#,##0"
+        },
+        "pelvic_health_ax_marketing_emr_j_eb": {
+          "value": 4.0,
+          "display_type": "n",
+          "number_format": "0"
+        },
+        "pelvic_health_tx_commitment_emr_j_ec": {
+          "value": 6.0,
+          "display_type": "n",
+          "number_format": "General"
+        },
+        "pva_4_wk_avg_commitment_formula_j_ed": {
+          "value": "#REF!",
+          "display_type": "f",
+          "number_format": "#,##0.00",
+          "formula": "=if(#REF!=\"\",\"Formula\",sum(#REF!)/sum(#REF!))",
+          "value_source": "cached_formula_result"
+        },
+        "true_pva_average_ef": {
+          "value": 5.929824561,
+          "display_type": "f",
+          "number_format": "#,##0.00",
+          "formula": "=sum(CL10,DE10,DQ10,EC10)/sum(CK10,DD10,DP10,EB10)",
+          "value_source": "cached_formula_result"
+        },
+        "utilization_eg": {
+          "value": 0.8235536031,
+          "display_type": "f",
+          "number_format": "0%",
+          "formula": "=AVERAGE(DW10,DK10,CX10)",
+          "value_source": "cached_formula_result"
+        }
+      }
+    }
+  ]
+}
